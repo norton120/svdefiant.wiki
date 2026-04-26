@@ -14,6 +14,12 @@ Sheets: Sta-Set Polyester Yacht Braid **1/2"** diameter, **64 ft**, purchased ne
 
 Very new sail, and sexy gold sun cover installed 04/2026. Mounted and furled!
 
+## Staysail
+<img width="50%" alt="staysail" src="https://github.com/user-attachments/assets/748a0ce1-49f9-4119-b93f-8dd3ce450c40" />
+
+Sheets are too long and pretty chewed up. I washed them for a week and used fabric softener etc.. but they are pretty much done. 
+My oldest, most worn sail. Once we have the furler, add webbing and a sacrificial cover to try and extend the life.
+
 ## Main
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/8cea4d12-0c8d-4e89-81c4-f5bd91e386bc" />
 

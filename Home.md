@@ -1,4 +1,3 @@
-# S/V Defiant 
 <img width="95%" alt="cover" src="https://github.com/user-attachments/assets/de27201d-a91e-44ce-a7ea-24d449512346" />
 
 Defiant is a 1989 Bayfield 36, designed by H. Ted Gozzard and also sold as the Gozzard 36 (essentially the same hull with different finishes — references and polar diagrams span both names). USCG documented, hailing port Philadelphia. Her refit began in July 2025 and is currently underway.

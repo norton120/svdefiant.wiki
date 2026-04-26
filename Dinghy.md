@@ -1,5 +1,3 @@
-# Dinghy
-
 ## Tender
 
 - **West Marine soft-bottom dinghy**

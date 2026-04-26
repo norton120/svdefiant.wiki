@@ -1,5 +1,3 @@
-# Interior
-
 ## Layout
 
 - Forward stateroom (Pullman berth, port side, w/ drawer, shelf, locker storage)

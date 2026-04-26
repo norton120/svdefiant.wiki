@@ -1,5 +1,3 @@
-# Home Assistant
-
 HA is the central data plane for sensors and monitoring on Defiant. It cuts across [[Electrical]], [[Nav]], [[Engine]], and [[Plumbing]].
 
 ## Hardware

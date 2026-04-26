@@ -1,5 +1,3 @@
-# Ground Tackle
-
 ## Primary anchor
 
 - **Rocna 20 kg** on the bowsprit roller

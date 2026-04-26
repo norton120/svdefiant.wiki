@@ -1,5 +1,3 @@
-# Electrical
-
 ## House Bank
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a02955ac-7cd6-4481-84a6-ff8196ecc52a" />
 

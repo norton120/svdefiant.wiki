@@ -1,5 +1,3 @@
-# HVAC
-
 Two systems aboard: a Vevor diesel parking heater (primary heat) and a central air handler (cooling, plus possible reverse-cycle heating).
 
 ## Diesel parking heater (Vevor)

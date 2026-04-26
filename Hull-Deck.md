@@ -1,5 +1,3 @@
-# Hull / Deck
-
 ## Hull
 
 - 1989 Bayfield 36

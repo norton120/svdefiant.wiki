@@ -1,5 +1,3 @@
-# Safety
-
 ## Documentation
 
 ### USCG Auxiliary Vessel Safety Check (VSC) — pending

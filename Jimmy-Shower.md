@@ -1,5 +1,3 @@
-# Jimmy Shower
-
 *Cleaning up like a human being while living onboard.* &#x1f6bf;
 
 > Turning a gallon of fresh water and 100Wh into a hot, every-day shower.

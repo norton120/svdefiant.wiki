@@ -1,5 +1,3 @@
-# Sails
-
 ## Inventory
 
 | Sail | Status | Notes |

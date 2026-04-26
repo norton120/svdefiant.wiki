@@ -1,5 +1,3 @@
-# Rigging
-
 ## Sail plan
 
 Canonical foretriangle and main dimensions:

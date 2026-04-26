@@ -1,5 +1,3 @@
-# Nav / Electronics
-
 ## AIS
 
 **MAIANA** open-source AIS transponder integrated with OpenPlotter.

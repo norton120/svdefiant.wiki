@@ -1,5 +1,3 @@
-# Engine
-
 ## Specs
 
 - **Yanmar 4JH2E**, 50 hp inboard, freshwater-cooled diesel

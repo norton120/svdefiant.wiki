@@ -1,5 +1,3 @@
-# Plumbing
-
 ## Fresh water
 
 - **Tankage**: dual Plastimo bladder tanks — **50 gal** + **25 gal** (75 gal total). The 25 gal acts as the "low water" warning when we divert to it.

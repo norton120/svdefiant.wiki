@@ -23,6 +23,8 @@ Battery bank lives in the salon under the starboard settee, amidship (relocated 
 
 ## Galley
 
+<img width="50%" alt="IMG_6122" src="https://github.com/user-attachments/assets/48a7d66b-37ef-441e-ba6b-2b99c5f108da" />
+
 - **Stove**: marine stove from a defunct Dutch brand — parts now self-fabricated:
   - Pivot blocks: 3D-printed (or machined from Delrin rod, drilled and tapped to M5/M6)
   - Burner caps: pending duplication via Xometry / Fictiv from CAD measurements

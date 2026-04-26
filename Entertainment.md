@@ -51,3 +51,10 @@ This happens in a containerized stack with soft polling; when _Defiant_ connects
 - LAN architecture, switch, key device IPs: see [[Connectivity]]
 - HA infra: see [[Home-Assistant]]
 - Nav desk hardware layout: see [[Nav]] / [[Interior]]
+
+## Sporting Goods
+There are lots of ways to be entertained without a screen. 
+In the quarterbirth locker:
+- fishing pole
+- snorkel gear
+... I need more hobbies. 

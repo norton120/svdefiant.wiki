@@ -11,6 +11,7 @@ The media stack runs on a small Pi cluster at the nav desk; audio routes from th
 > Once the salon viewscreen pi is moved out to an accessible spot, it will be easy to swap the viewscreen HDMI with the one for the mini projector on deck. This means on calm nights, hoist the main and 🎬  MOVIE NIGHT! 🍿 🎥  
 
 Everything is physically controlled by the media center:
+<img width="95%" alt="IMG_6336" src="https://github.com/user-attachments/assets/e040384d-bf32-441e-adae-ad65cf23b398" />
 
 
 ## Pis

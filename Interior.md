@@ -21,19 +21,6 @@ Battery bank lives in the salon under the starboard settee, amidship (relocated 
 - Nav desk: Pis (NAS, manager, Jellyfin), 5V rail, anchor alarm, starboard divider, USB SSD on OpenPlotter. See [[Nav]] and [[Entertainment]] for the media/network stack.
 - HVAC controls panel on the bulkhead next to the media wall (see [[HVAC]]).
 
-## Galley
-
-<img width="50%" alt="IMG_6122" src="https://github.com/user-attachments/assets/48a7d66b-37ef-441e-ba6b-2b99c5f108da" />
-
-- **Stove**: marine stove from a defunct Dutch brand — parts now self-fabricated:
-  - Pivot blocks: 3D-printed (or machined from Delrin rod, drilled and tapped to M5/M6)
-  - Burner caps: pending duplication via Xometry / Fictiv from CAD measurements
-- Sink rebuild pending (see [[Plumbing]])
-- Icebox compressor install pending
-- Galley shelf for compressor compartment pending
-- Dual faucets pending: washing w/ mixer + dedicated drinking
-- New sink — possibly one of the spare brand-new sinks from a previous project (fitment ❓), otherwise source one
-
 ## Storage
 
 - Quarterberth: catch-all currently — cleanup pending

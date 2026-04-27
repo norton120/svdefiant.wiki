@@ -3,7 +3,6 @@
 - [[Home]]
 
 **Systems**
-
 - [[Electrical]]
 - [[Rigging]]
 - [[Sails]]
@@ -17,6 +16,7 @@
 - [[Entertainment]]
 - [[Hull-Deck]]
 - [[Interior]]
+  - [[Galley]]
 - [[Ground-Tackle]]
 - [[Safety]]
 - [[Dinghy]]

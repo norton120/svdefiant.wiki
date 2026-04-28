@@ -7,6 +7,8 @@ I did finally discover the culprit of my missing port side lighting:
 
 <img width="50%" alt="towel?" src="https://github.com/user-attachments/assets/6b415664-0d1c-4369-8f9e-96adc3086dd4" />
 
+*Towel. A F@*king towel.
+
 The toerails needed to be rebedded and were leaking, so somebody had a brilliant idea to open up the panels, shove several bath towels into the leaking hull joint, and then screw everything back shut 💀 . One of the towels that was wrapped against the very old spade connectors for the port lighting had started to burn (forever moisture + electricity does that) and thankfully had shorted out and burned through the wire before it could be much worse. 
 
 In addition to replacing the bad wiring I ran a second 14/2 for my [universal leds](#universal-leds). Now I had can lights in every room that worked, on both sides of the boat! I replaced all the can baton bulbs with LED drop-ins, and now I could at least enjoy all the warmth and light that late 1980's boating had to offer.
@@ -22,7 +24,7 @@ To make this work I ran a pair of LED strips everywhere I wanted light (that is 
 
 <img max-width="100%" alt="red" src="https://github.com/user-attachments/assets/f927fb06-bae1-4d53-a8a2-2571c7b132bc" />
 
-**every light goes red or goes dark with one switch. Instant night running 😎 
+*every light goes red or goes dark with one switch. Instant night running* 😎
 
 ## Switches
 DC switching is actually really hard. AC is simple to cut because it _alternates_; that means moments after you flip a house switch the current is going the "wrong" way and the circuit is cut (and stays that way). DC, on the other hand, is going full-speed towards the load. So a common household switch _may_ cut the power, or it may arc and stay arc'd, turning into a tiny hidden welder. That's bad. 
@@ -33,12 +35,8 @@ I looked forever and finally found DC switches that didn't look like shitty proj
 That was in October 2025. These switches stayed hanging from loose wires until late April 2026, when I finally made proper mounts and attached the switches for the nav, kitchen, and head lights. 
 <img width="100%" alt="galley switch" src="https://github.com/user-attachments/assets/41f364d9-39c2-4132-8317-371640757c3a" />
 
-**still need to properly route the wires (I am holding off until I mount the breadbox lights that will tee off these) but the switch looks good**
+*I still need to properly route the wires (I am holding off until I mount the breadbox lights that will tee off these) but the switch looks good*
 
 <img width="100%" alt="nav desk switch" src="https://github.com/user-attachments/assets/610c8f03-7d74-4e27-82cd-d44e39e5e793" />
-
-**nav desk!**
-
 <img width="100%" alt="nav desk switch" src="https://github.com/user-attachments/assets/bec10a8a-1d70-463d-a3e0-2e5ed1c3fb5b" />
-
-**nav desk!**
+*nav desk!*

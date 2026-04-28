@@ -4,6 +4,7 @@
 
 **Systems**
 - [[Electrical]]
+  - [[Lighting]]
 - [[Rigging]]
 - [[Sails]]
 - [[Plumbing]]

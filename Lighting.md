@@ -30,6 +30,7 @@ To make this work I ran a pair of LED strips everywhere I wanted light (that is 
 DC switching is actually really hard. AC is simple to cut because it _alternates_; that means moments after you flip a house switch the current is going the "wrong" way and the circuit is cut (and stays that way). DC, on the other hand, is going full-speed towards the load. So a common household switch _may_ cut the power, or it may arc and stay arc'd, turning into a tiny hidden welder. That's bad. 
 
 I looked forever and finally found DC switches that didn't look like shitty project toggles: 
+
 <img width="151" height="240" alt="image" src="https://github.com/user-attachments/assets/316c7a8e-c8b0-41ad-97a4-87f83a2e0a48" />
 
 That was in October 2025. These switches stayed hanging from loose wires until late April 2026, when I finally made proper mounts and attached the switches for the nav, kitchen, and head lights. 
@@ -39,4 +40,5 @@ That was in October 2025. These switches stayed hanging from loose wires until l
 
 <img width="100%" alt="nav desk switch" src="https://github.com/user-attachments/assets/610c8f03-7d74-4e27-82cd-d44e39e5e793" />
 <img width="100%" alt="nav desk switch" src="https://github.com/user-attachments/assets/bec10a8a-1d70-463d-a3e0-2e5ed1c3fb5b" />
+
 *nav desk!*

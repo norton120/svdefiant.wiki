@@ -42,3 +42,31 @@ That was in October 2025. These switches stayed hanging from loose wires until l
 <img width="100%" alt="nav desk switch" src="https://github.com/user-attachments/assets/bec10a8a-1d70-463d-a3e0-2e5ed1c3fb5b" />
 
 *nav desk!*
+
+## Breadbox lights 
+I have wanted to do this _forever_, and I had the soldering iron and helping hands out anyway. So today (April 30 2026) I finally wired up the light in the fresh pantry (aka "breadbox"). 
+
+This huge storage space is under the companionway stairs and right off the galley. The dark plexiglass doors make an already cave-like space basically a blind hole, even in daylight. 
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/47051d94-62e3-47c5-9498-759f2af43456" />
+
+*So much brighter! Only now I actually need to keep more food stocked than a red pepper and some clementines.*
+
+Of course, they are universal lighting and red-ready. 
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/109ab959-20e9-40c6-b774-e5f776c2ad27" />
+ 
+The lights are switched with the rest of the galley - so you only see food when you want to see food. 
+
+## The Nav Desk VMS Lights
+At the same time I was installing the breadbox lights, I decided to handle the VMS cluster lighting. Even in broad daylight, the inside of the nav desk has always required a torch or flashlight to work without going blind. Chart plotters and critical sensors don't fail on the dock, in the daylight - they need emergency repairs at 3am when the weather has turned on you. So anywhere that critically important systems (like the VMS) are located, there needs to be instant light (white and red) baked in. 
+
+<img width="1578" height="1184" alt="image" src="https://github.com/user-attachments/assets/0abb9d61-c7dd-40ca-bdec-7ea21ba91041" />
+
+*plenty of light for whatever needs soldering, or re-wiring, or whatever-ing*
+
+https://github.com/user-attachments/assets/f7ffdeb6-1a29-4cc5-b690-8400e4979d2d
+
+*pressure switches!* If you need to open the nav desk, the lighting will be there
+
+With the embedded lights on the white/red circuit, the nav desk finally feels complete.

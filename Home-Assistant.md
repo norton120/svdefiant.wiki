@@ -47,8 +47,13 @@ Plan covered in [[Electrical]] § Per-circuit monitoring. Architecture:
 - **LCARS theme** (cb-lcars)
 - Screenshots / view layout ❓
 
+## Operational state (Defiant mode / location)
+
+HA is the canonical store for boat operational state — current location, mode (underway / anchored / moored / docked / hauled-out), destination and ETA. The entity layout, the auto-detection automations (shore-power → docked, SoG → underway), and the data flow from Signal K and the Victron Cerbo are documented on [[Vessel-Management-System]].
+
 ## Cross-refs
 
+- Vessel-wide integration overview: [[Vessel-Management-System]]
 - Network architecture: [[Connectivity]]
 - Media stack: [[Entertainment]]
 - Calibration values for Victron devices: [[Electrical]]

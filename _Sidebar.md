@@ -14,6 +14,7 @@
 - [[Nav]]
 - [[Connectivity]]
 - [[Home-Assistant]]
+  - [[Vessel-Management-System]]
 - [[Entertainment]]
 - [[Hull-Deck]]
 - [[Interior]]

@@ -7,7 +7,7 @@ I did finally discover the culprit of my missing port side lighting:
 
 <img width="50%" alt="towel?" src="https://github.com/user-attachments/assets/6b415664-0d1c-4369-8f9e-96adc3086dd4" />
 
-*Towel. A F@*king towel.
+*Towel. A F@*king towel.*
 
 The toerails needed to be rebedded and were leaking, so somebody had a brilliant idea to open up the panels, shove several bath towels into the leaking hull joint, and then screw everything back shut 💀 . One of the towels that was wrapped against the very old spade connectors for the port lighting had started to burn (forever moisture + electricity does that) and thankfully had shorted out and burned through the wire before it could be much worse. 
 

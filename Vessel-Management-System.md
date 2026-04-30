@@ -2,28 +2,28 @@ The Vessel Management System (VMS) is the umbrella term for the Pi-based hardwar
 
 ## Hosts
 
-### Home Assistant Pi (HAOS, `homeassistant.local`)
+### Home Assistant Pi (HAOS)
 
 The state plane. See [[Home-Assistant]] for hardware and sensor details.
 
-- HA web UI on `:8123`; REST API used by the `defiant` CLI for state reads/writes.
-- Hosts the Mosquitto MQTT broker that all sensor publishers feed into.
-- Long-lived access tokens issued from `/profile/security` for programmatic clients.
+- Standard HA web UI / REST API; the `defiant` CLI uses the REST API for state reads/writes.
+- Hosts the Mosquitto MQTT broker that all onboard sensor publishers feed into.
+- Long-lived access tokens issued from the HA profile page for programmatic clients.
 
-### OpenPlotter Pi (`openplotter.local`, Pi 5 + MacArthur HAT)
+### OpenPlotter Pi (Pi 5 + MacArthur HAT)
 
 The navigation plane. See [[Nav]] for AIS / N2K / autopilot wiring.
 
-- Signal K v2.25 with the `signalk-mqtt-home-assistant` plugin (despite the name, it publishes RAW SK deltas — not HA-discovery configs — see [[Nav]] § Signal K → HA bridge).
-- Publishes `navigation.position`, `navigation.speedOverGround`, `navigation.courseOverGroundTrue` to bare MQTT topics on the HAOS broker; minimum interval 60 s.
+- Signal K with the `signalk-mqtt-home-assistant` plugin (despite the name, it publishes RAW SK deltas — not HA-discovery configs — see [[Nav]] § Signal K → HA bridge).
+- Publishes `navigation.position`, `navigation.speedOverGround`, `navigation.courseOverGroundTrue` to bare MQTT topics on the HA broker; minimum interval 60 s.
 - Mirrors the chartplotter view to the helm tablet.
 
-### Ironclaw agent Pi (`ironclaw.local`)
+### Ironclaw agent Pi
 
 The agent plane. Headless Pi 5 running an [ironclaw](https://github.com/nearai/ironclaw) instance ("Smee", First Mate persona aboard Defiant) with telegram + web channels.
 
 - Reaches HA over the LAN for state queries via the `defiant` CLI.
-- Public via Tailscale Funnel for remote control (see ironclaw deploy notes — kept out of this wiki).
+- Reachable remotely via Tailscale Funnel (deploy / hostname details kept out of this wiki).
 
 ### Victron Cerbo GX
 

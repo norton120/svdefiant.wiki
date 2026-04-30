@@ -42,7 +42,7 @@ The OpenPlotter Pi publishes raw Signal K deltas to the HAOS Pi's Mosquitto brok
   - `navigation.position` — `{"value": {"latitude": ..., "longitude": ...}, ...}`
   - `navigation.speedOverGround` — `{"value": <m/s>, ...}`
   - `navigation.courseOverGroundTrue` — `{"value": <radians>, ...}`
-- **Auth**: SK plugin authenticates to Mosquitto as HA user `signalk` (Mosquitto add-on default = HA users).
+- **Auth**: SK plugin authenticates to Mosquitto via a dedicated HA user (Mosquitto add-on default = HA users).
 - **HA discovery**: not provided by the plugin despite the name. Discovery configs are published from the refit repo (`scripts/ha_setup/signalk_mqtt_discovery.py`) — these create `sensor.defiant_signal_k_*` and `device_tracker.defiant_signal_k_defiant`. See [[Vessel-Management-System]] for the full integration picture.
 
 ### NMEA 2000 (CAN bus via MacArthur HAT)

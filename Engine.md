@@ -23,51 +23,18 @@ The pump fill is a real maintenance item, not optional.
 
 - **2 × 45 gal** tanks (90 gal total)
 - Tanks were pulled, cleaned, and POR-15 protected in 2019
-- **Fuel sender**: resistive 2-wire, monitored via ESP32 + ADS1115 + voltage divider feeding HA. Standard Wema replacement is **240–33Ω (European)** if current sender stops responding.
+- **Fuel sender**: resistive 2-wire, monitored via ESP32 + ADS1115 + ...
 
-## Service log
+## Impeller Service
 
-| Date | Service | Notes |
-|------|---------|-------|
-| 2026-04 | Oil top-off, ATF top-off | partial — full drain pending |
-| 2026-04 | Earth ground bus contacts secured along run with zip-tied screw mounts (cable management; not an electrical change) | |
+### Photo Log
 
-## Maintenance schedule
+| Date | Photo | Notes |
+|------|-------|-------|
+| 2026-04-30 | ![Impeller](engine-impeller-2026-04-30.jpg) | Pre-replacement photo — housing inspected, impeller removed intact |
 
-- Hours-based schedule pending ❓
-- Serpentine belt — last replaced ❓ (fix on next service)
-- Impeller — last replaced ❓ (fix on next service)
-- Coolant — last changed ❓ (fix on next service)
-- Primary + secondary fuel filters — last changed ❓ (fix on next service)
+### Service History
 
-## Cooling
-
-- Raw water → Groco strainer → impeller → heat exchanger → exhaust
-- Coolant change pending
-
-## Transmission
-
-- **Kanzaki / Carl Hurth KBW20**, direct drive
-- Transmission serial: **9729** (per survey)
-- ATF topped off 2026-04
-- Zip tie replacement pending
-
-### Dipstick gotcha
-
-- **Single groove on the dipstick = MAXIMUM oil level.** Dipstick tip = minimum.
-- **Do NOT screw the dipstick in** to check level — rest it on top of the filler hole. Screwing it in produces a false low reading.
-
-## Air
-
-- Air intake (pending replacement from Chesapeake Cove)
-- Air filter / snorkel replacement pending
-
-## Open items
-
-- Proper oil change (full drain)
-- Change impeller
-- Change water pump oil
-- New coolant
-- Replace air filter / snorkel
-- Replace zip tie on transmission
-- Clean Groco filter
+| Date | Action | Parts | Next Due |
+|------|--------|-------|----------|
+| 2026-05-02 | Replace impeller | Johnson 4JH2E kit | 2027-05 |

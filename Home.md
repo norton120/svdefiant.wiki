@@ -43,6 +43,7 @@ This also serves as a technical log of sorts, and saves normal people the pain o
 - [[Ground-Tackle]] — anchors, rodes, windlass, rollers
 - [[Safety]] — lifejackets, PLBs, EPIRB, flares, fire, MOB
 - [[Dinghy]] — tender, outboard, davits
+- [[Materials]] — bronze, stainless, fasteners — what's real and what's garbage
 
 ## Resources
 

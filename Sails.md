@@ -30,9 +30,20 @@ Brand. F*@king. New. This sail still had tags on it when it went up the second w
 - Top and bottom battens have protective end caps on **one end only**.
 - **Cap goes on the leech end**, uncapped end toward the luff.
 
-## Covers
+## Sacrificial Sun Covers
 
-- Mack Pack: installed
+A brand new Mack Pack with integrated Lazy Jacks was installed in April 2026. The Sunbrella color is "OCEAN BLUE"
+<img width="100%" alt="Mack Pack" src="https://github.com/user-attachments/assets/e38276a5-128a-4dc8-91a0-35650861fb12" />
+Mack Pack measurements: 
+A= 2' 3"
+B= 14' 7"
+C= 14' 8"
+D= Use Buckles
+P= 39' 7"
+
+Also installed, the stainless Mack Pack bracket. 
+
+
 - Staysail cover: pending
 - Staysail sacrificial UV cover: pending
 

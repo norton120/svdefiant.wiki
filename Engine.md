@@ -25,10 +25,10 @@ The pump fill is a real maintenance item, not optional.
 
 | Point | Location |
 |-------|----------|
-| **Heat exchanger drain** | Front of block, below the first pulley |
-| **Engine block drain** | Starboard side, rear of block (transom end), above crankshaft centerline |
+| **Heat exchanger drain** | Port side, front of block below the first pulley (brass petcock) |
+| **Engine block drain** | ??? — service manual says starboard side rear, but not found on this engine |
 | **Expansion tank** | Remove cap to allow air in while draining |
 
-The block drain is hard to find in service manuals — confirmed via Seloc manual for '75-'98 4JH/4JH2 series.
+**Note**: The block drain location is unclear. Yanmar service manuals reference a starboard-side drain at the rear of the block (above crankshaft centerline, aft of oil filter), but this has not been physically confirmed on this engine. Some 4JH2Es may have both drains on the port side, or the block drain may be a hex bolt rather than a petcock.
 
 ## Fuel

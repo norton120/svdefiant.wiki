@@ -25,7 +25,7 @@ The pump fill is a real maintenance item, not optional.
 
 | Point | Location |
 |-------|----------|
-| **Heat exchanger drain** | Port side, bottom of the heat exchanger |
+| **Heat exchanger drain** | Front of block, below the first pulley |
 | **Engine block drain** | Starboard side, rear of block (transom end), above crankshaft centerline |
 | **Expansion tank** | Remove cap to allow air in while draining |
 

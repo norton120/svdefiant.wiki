@@ -1,3 +1,21 @@
+## Running Lights (Navigation Lights)
+
+### Mount Specifications
+
+Both bow and stern running light mounts are identical:
+
+- **Plate shape**: Rounded rectangle
+- **Plate dimensions**: 4½" × 3½" (width × height)
+- **Mounting holes**: 2 holes, 2½" on center spacing
+
+*Measurements taken April 2026 for replacement fabrication.*
+
+### Status
+
+Current mounts need replacement. See issue #73 for tracking.
+
+---
+
 ## AIS
 
 **MAIANA** open-source AIS transponder integrated with OpenPlotter.
@@ -39,9 +57,9 @@ The OpenPlotter Pi publishes raw Signal K deltas to the HAOS Pi's Mosquitto brok
 
 - **Plugin**: `signalk-mqtt-home-assistant` (configured via SK admin → plugins). Min publish interval: 60 s.
 - **Topics published** (bare, NOT under `homeassistant/`):
-  - `navigation.position` — `{"value": {"latitude": ..., "longitude": ...}, ...}`
-  - `navigation.speedOverGround` — `{"value": <m/s>, ...}`
-  - `navigation.courseOverGroundTrue` — `{"value": <radians>, ...}`
+  - `navigation.position` — `{\"value\": {\"latitude\": ..., \"longitude\": ...}, ...}`
+  - `navigation.speedOverGround` — `{\"value\": <m/s>, ...}`
+  - `navigation.courseOverGroundTrue` — `{\"value\": <radians>, ...}`
 - **Auth**: SK plugin authenticates to Mosquitto via a dedicated HA user (Mosquitto add-on default = HA users).
 - **HA discovery**: not provided by the plugin despite the name. Discovery configs are published from the refit repo (`scripts/ha_setup/signalk_mqtt_discovery.py`) — these create `sensor.defiant_signal_k_*` and `device_tracker.defiant_signal_k_defiant`. See [[Vessel-Management-System]] for the full integration picture.
 
@@ -119,6 +137,7 @@ Summary — full detail on [[Connectivity]]:
 - Connect MPPTs to Cerbo via VE.Direct (see [[Electrical]] — confirmed dead end on cabling, pursuing BLE Instant Readout)
 - Autopilot remote
 - B&G fuse block
+- Replace running light mounts (see above)
 
 ## Parts list
 

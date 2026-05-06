@@ -39,7 +39,7 @@ These bastards are hard to get to and hard to find. They have little plastic kno
 
 **(there's the little bastard)**
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/2922513e-bd5c-464c-9d75-46567d632e25" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/22380c26-ab42-4e77-9e52-e89f184a3f44" />
 
 **(the starboard one is almost to the back of the motor, right below the mixer elbow)**
 

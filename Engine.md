@@ -35,7 +35,7 @@ This is the easy one.
 #### Two Rear Screw Ports
 These bastards are hard to get to and hard to find. They have little plastic knobs that you can hand-screw in or out. The starboard one has a hose on it (leading nowhere?) so plug that hose into your drain hose. The port one you'll plug directly to the port on the bottom. 
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0991cb6b-d2e6-405d-a3a9-c39b66a532b1" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c4275d79-e407-4220-b03e-4ace37f027dc" />
 
 **(there's the little bastard)**
 

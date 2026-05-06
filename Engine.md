@@ -9,7 +9,20 @@
 - **Capacity (with filter): 4.8 L (5.1 qt)**
 - **Grade: Chevron Delo 400 XLE 15W-40 CK-4** (or any 15W-40 CD or higher)
 
-## Coolant Drain Ports
+# Coolant System
+- Groco filter and main thru hull are in the quarterbirth forward panel.
+
+### Thermostat
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/6f8acbf6-6238-4efa-bb79-7bbfe296f480" />
+
+Front top of the motor. When replacing drain all the coolant out of the elbow (you won't get a good gasket seal otherwise). 
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/2ec97f06-ad66-4f67-bfca-3a5b373238c6" />
+
+You have to get all that gunk out, including the thin paper ring gasket that looks like it should be rubber. **Tip:** put a paper towel in there and run a shop vac right at it while you scrape to keep the gunk from getting in there and clogging the exchanger. 
+
+### Draining Coolant
 When changing the coolant, there are three spots that need to get drained. 
 
 #### Thermostat Elbow

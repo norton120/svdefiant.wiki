@@ -3,32 +3,33 @@
 - **Yanmar 4JH2E**, 50 hp inboard, freshwater-cooled diesel
 - Repowered 1998 (current engine)
 - Serpentine belt conversion driving the Balmar 120A alternator
-- Spare parts aboard: filters, belts, seals, wiring, etc.
 
 ### Oil
 
 - **Capacity (with filter): 4.8 L (5.1 qt)**
 - **Grade: Chevron Delo 400 XLE 15W-40 CK-4** (or any 15W-40 CD or higher)
 
-### Raw water pump — separately lubricated (gotcha)
-
-The 4JH2E has **two oil fill plugs**, both labeled "oil" and physically interchangeable. Don't conflate them:
-
-- **Valve cover** = main crankcase (the 4.8 L fill above)
-- **Pump assembly fill** = raw water pump gear oil (~100–200 mL). Use vacuum extraction to drain — no drain plug.
-
-The pump fill is a real maintenance item, not optional.
-
 ## Coolant Drain Ports
+When changing the coolant, there are three spots that need to get drained. 
 
-**For coolant system service (changes, not winterization):**
+#### Thermostat Elbow
+This is the easy one. 
 
-| Point | Location |
-|-------|----------|
-| **Heat exchanger drain** | Port side, front of block below the first pulley (brass petcock) |
-| **Engine block drain** | ??? — service manual says starboard side rear, but not found on this engine |
-| **Expansion tank** | Remove cap to allow air in while draining |
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/336e3573-28b4-4949-a14d-ddab7ab5d33a" />
 
-**Note**: The block drain location is unclear. Yanmar service manuals reference a starboard-side drain at the rear of the block (above crankshaft centerline, aft of oil filter), but this has not been physically confirmed on this engine. Some 4JH2Es may have both drains on the port side, or the block drain may be a hex bolt rather than a petcock.
+**(hook up a little hose to this, make sure to take the cap off the heat exchanger so it can vent or nothing will come out)**
 
-## Fuel
+#### Two Rear Screw Ports
+These bastards are hard to get to and hard to find. They have little plastic knobs that you can hand-screw in or out. The starboard one has a hose on it (leading nowhere?) so plug that hose into your drain hose. The port one you'll plug directly to the port on the bottom. 
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0991cb6b-d2e6-405d-a3a9-c39b66a532b1" />
+
+**(there's the little bastard)**
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/2922513e-bd5c-464c-9d75-46567d632e25" />
+
+**(the starboard one is almost to the back of the motor, right below the mixer elbow)**
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/431b2567-4a57-4091-836f-b0296117ebdf" />
+
+**(port is easier, just follow that wire loom)**

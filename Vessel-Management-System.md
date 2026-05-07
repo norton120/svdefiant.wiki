@@ -1,5 +1,9 @@
 The Vessel Management System (VMS) is the umbrella term for the Pi-based hardware/software stack that manages Defiant's operational state, sensors, and automation. It comprises three Raspberry Pis at the nav desk, the Victron Cerbo GX, and a network of MQTT and REST data flows that converge on Home Assistant as the single source of truth for boat state.
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/843ccdfa-a1ed-45bf-952e-8fe42877e1d8" />
+
+**The stack assembled in the nav desk**
+
 ## Hosts
 
 ### Home Assistant Pi (HAOS)

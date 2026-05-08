@@ -15,6 +15,7 @@
 - [[Connectivity]]
 - [[Home-Assistant]]
   - [[Vessel-Management-System]]
+  - [[Pi-Provisioning]]
   - [[Pi-Monitoring]]
 - [[Entertainment]]
 - [[Hull-Deck]]

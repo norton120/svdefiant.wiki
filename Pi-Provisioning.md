@@ -58,8 +58,9 @@ vcgencmd get_throttled                                # should print throttled=0
 
 - ✅ `boatflix.local`
 - ✅ `ironclaw.local` (EEPROM update flashed; takes effect on next reboot)
+- ✅ `openplotter.local`
 - ❓ `salonviewscreen.local` — confirm during next visit
-- ❓ `homeassistant.local` (HAOS — has its own update tooling, the procedure above is for raspberrypi-os)
+- ⏳ `homeassistant.local` (HAOS) — not yet done; HAOS doesn't expose `rpi-eeprom-config` or shell access to `/boot/firmware/config.txt` the same way raspberrypi-os does. Open question: easiest path is probably the SSH/Terminal HA add-on + `mount -o remount,rw /mnt/boot` or pulling the SD/NVMe out and editing on another host.
 
 ## Cross-refs
 

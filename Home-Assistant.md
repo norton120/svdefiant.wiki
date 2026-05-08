@@ -51,9 +51,14 @@ Plan covered in [[Electrical]] § Per-circuit monitoring. Architecture:
 
 HA is the canonical store for boat operational state — current location, mode (underway / anchored / moored / docked / hauled-out), destination and ETA. The entity layout, the auto-detection automations (shore-power → docked, SoG → underway), and the data flow from Signal K and the Victron Cerbo are documented on [[Vessel-Management-System]].
 
+## Per-Pi health metrics
+
+Each onboard Raspberry Pi runs `rpi-mqtt-monitor` as a `*/2 min` cron job, publishing CPU / memory / temperature / disk / uptime / net throughput as MQTT discovery messages. See [[Pi-Monitoring]] for the install recipe and host inventory.
+
 ## Cross-refs
 
 - Vessel-wide integration overview: [[Vessel-Management-System]]
 - Network architecture: [[Connectivity]]
 - Media stack: [[Entertainment]]
+- Per-Pi health metrics: [[Pi-Monitoring]]
 - Calibration values for Victron devices: [[Electrical]]

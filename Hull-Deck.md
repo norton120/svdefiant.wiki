@@ -65,6 +65,12 @@ Notable through-hulls / deck penetrations:
 - Anchor drop button at bow — pending
 - Eisenglass cleaned 2026-04
 
+### Bow Pulpit Running Light Mounts
+
+- **Fasteners**: #10 × 3/4" 316 SS screws
+- **Quantity**: 2 screws per stanchion mount
+- Logged: 2026-05-11
+
 ## Open items
 
 - Unclog cockpit scupper

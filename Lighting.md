@@ -34,9 +34,17 @@ I looked forever and finally found DC switches that didn't look like shitty proj
 <img width="151" height="240" alt="image" src="https://github.com/user-attachments/assets/316c7a8e-c8b0-41ad-97a4-87f83a2e0a48" />
 
 That was in October 2025. These switches stayed hanging from loose wires until late April 2026, when I finally made proper mounts and attached the switches for the nav, kitchen, and head lights. 
+<img width="100%" alt="main switch" src="https://github.com/user-attachments/assets/bdd1675c-85d9-4e14-ac32-44ded721f39c" />
+
+*The polarity switch at the companionway. Up for white, down for red, middle kills all the lights*
+
 <img width="100%" alt="galley switch" src="https://github.com/user-attachments/assets/41f364d9-39c2-4132-8317-371640757c3a" />
 
-*I still need to properly route the wires (I am holding off until I mount the breadbox lights that will tee off these) but the switch looks good*
+*The switch wires will be hidden in the new tile panels. This is the galley on the right as you walk in*
+
+<img width="100%" alt="head" src="https://github.com/user-attachments/assets/fece53e3-de2b-4f90-b7f7-f6f95439221a" />
+
+*bathroom switch (will hide the wires when I tile)*
 
 <img width="100%" alt="nav desk switch" src="https://github.com/user-attachments/assets/610c8f03-7d74-4e27-82cd-d44e39e5e793" />
 <img width="100%" alt="nav desk switch" src="https://github.com/user-attachments/assets/bec10a8a-1d70-463d-a3e0-2e5ed1c3fb5b" />

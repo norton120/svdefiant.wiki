@@ -21,17 +21,12 @@ A single AGM starter battery in a battery box under the engine bed (Interstate 2
 
 ### Alternator
 
-- **Balmar 120A** with **MC-614 external regulator** (still installed)
+- **Balmar 120A** with **MC-618 external regulator**
 - Serpentine belt conversion on the Yanmar 4JH2E
 - Currently only feeds the starter battery (oversized for a single AGM)
+- Planned addition of a Victron DC-DC charger to feed the house bank.
 
-### Planned upgrade
-
-- Reset the Balmar regulator and add a **Victron DC-DC charger** to feed the house bank.
-
-### Battery Monitoring — SG200 SmartShunt + MC-618 Regulator
-
-**Installed 2026-05-13**
+### Battery Monitoring — SG200 SmartShunt
 
 - **SG200 Battery Monitor Kit** (Balmar)
   - SmartShunt: 350A continuous, 12V-48V compatible

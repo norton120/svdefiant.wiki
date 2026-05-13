@@ -26,6 +26,14 @@ Battery bank lives in the salon under the starboard settee, amidship (relocated 
 - Quarterberth: catch-all currently — cleanup pending
 - "Stuff with no home" plan: keep it light, find homes during refit
 
+### Quarterberth locker door openings
+
+- **Width**: 10.5"
+- **Height**: 38"
+- **Max depth**: 22" (midway up)
+- **Bottom depth**: 9"
+- Logged: 2026-05-11
+
 ## Open items
 
 - Clean up quarterberth

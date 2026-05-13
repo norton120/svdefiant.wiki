@@ -1,6 +1,19 @@
 The galley needs a lot of love. But it has come a long way in a short time! 
 
+## Dimensions
+
+### Galley compartment forward of icebox
+
+- **Opening width**: 4.5" (5.5" wide compartment, 0.5" ledge on each side)
+- **Interior width**: 7.25"
+- **Depth**: 27"
+- **Shelf height from bottom**: 12.5"
+- **Shelf depth from front**: 11.5"
+- **Shelf to hull**: 10"
+- Logged: 2026-05-11
+
 ## Stove
+
 <img width="50%" alt="IMG_6122" src="https://github.com/user-attachments/assets/48a7d66b-37ef-441e-ba6b-2b99c5f108da" />
 
 This has been a slow struggle to bring this stove to life, but the payoff has been pretty solid thus far. 

@@ -24,7 +24,7 @@ The navigation plane. See [[Nav]] for AIS / N2K / autopilot wiring.
 
 ### Ironclaw agent Pi
 
-The agent plane. Headless Pi 5 running an [ironclaw](https://github.com/nearai/ironclaw) instance ("Smee", First Mate persona aboard Defiant) with telegram + web channels.
+The agent plane. Headless Pi 5 running an [ironclaw](https://github.com/nearai/ironclaw) instance ("Stubb", First Mate persona aboard Defiant) with telegram + web channels.
 
 - Reaches HA over the LAN for state queries via the `defiant` CLI.
 - Reachable remotely via Tailscale Funnel (deploy / hostname details kept out of this wiki).

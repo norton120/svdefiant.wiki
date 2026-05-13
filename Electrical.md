@@ -27,6 +27,28 @@ A single AGM starter battery in a battery box under the engine bed (Interstate 2
 
 ### Planned upgrade
 
-Reset the Balmar regulator and add a **Victron DC-DC charger** to feed the house bank.
+- Reset the Balmar regulator and add a **Victron DC-DC charger** to feed the house bank.
+
+### Battery Monitoring — SG200 SmartShunt + MC-618 Regulator
+
+**Installed 2026-05-13**
+
+- **SG200 Battery Monitor Kit** (Balmar)
+  - SmartShunt: 350A continuous, 12V-48V compatible
+  - Color Display (2.0625" cutout, IP65 front-rated)
+  - Bluetooth Gateway (SG2-0300) for mobile app access
+  - SmartLink network supports up to 32 devices
+
+- **MC-618 Regulator** (upgrade from MC-614)
+  - External regulator for Balmar alternators
+  - Configurable charge profiles for LiFePO₄, AGM, flooded, gel
+  - Temperature compensation
+
+- **Configuration notes**:
+  - Chemistry: LiFePO₄ (code 05)
+  - SmartShunt mounted in dry location, close to battery bank
+  - All loads/sources must terminate at or before the "CABLE" end of shunt
+  - Aux voltage leads (AUX-1, AUX-2) for starter battery monitoring
+  - Fuse required on 60" positive power lead (within 6" of battery)
 
 ## Inverter/Charger

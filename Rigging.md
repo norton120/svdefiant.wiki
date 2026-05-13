@@ -35,6 +35,7 @@ The mast came down for a full going-over in 2019:
 - Vertical drop from that block straight down to the mast: **30'**
 - Cable: **5/16" wire (8 mm)**
 - Lower terminal: **HAYN 12S16R stud**
+- **Swage fitting dimensions**: 13.55mm at cable, 16.65mm at fattenest part (bottom) — logged 2026-05-11
 
 ## Winches + Spars
 

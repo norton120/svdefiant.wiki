@@ -2,7 +2,7 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a02955ac-7cd6-4481-84a6-ff8196ecc52a" />
 
 LiFePO₄ across 10 × 12V WattCycle 100Ah bluetooth (internal BMS) batteries.
-9 are in the main house bank, one is dedicated to the Electroscan macerator ("electropooper").
+9 are in the main house bank, one is dedicated to the Electroscan macerator ("electropooster").
 
 Three different capacity numbers are all valid for different things:
 
@@ -21,12 +21,18 @@ A single AGM starter battery in a battery box under the engine bed (Interstate 2
 
 ### Alternator
 
-- **Balmar 120A** with **MC-618 external regulator**
+- **Balmar 120A** with **MC-618 external regulator** (installed 2026-05-13, upgrade from MC-614)
 - Serpentine belt conversion on the Yanmar 4JH2E
 - Currently only feeds the starter battery (oversized for a single AGM)
-- Planned addition of a Victron DC-DC charger to feed the house bank.
+- **Harness note (2026-05-13)**: 2 sense wires had cracked connector on alternator side — replaced with spade connectors as temporary fix. Next belt service should crimp in Deutsch connector for long-term reliability.
 
-### Battery Monitoring — SG200 SmartShunt
+### Planned upgrade
+
+- Add a **Victron DC-DC charger** to feed the house bank.
+
+### Battery Monitoring — SG200 SmartShunt + MC-618 Regulator
+
+**Installed 2026-05-13**
 
 - **SG200 Battery Monitor Kit** (Balmar)
   - SmartShunt: 350A continuous, 12V-48V compatible

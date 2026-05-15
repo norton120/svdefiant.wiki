@@ -9,7 +9,7 @@
 
 The previous owner installed a Balmar 120A with serpentine belt conversion. This has been removed. The crank pulley is the stock single-groove Yanmar part — not a multi-groove conversion pulley. The conversion kit (PK-4JH2-E or Balmar 48-YSP-4JH-E) slips a multi-groove pulley over the stock one using extra bolt holes. When removing the conversion, the multi-groove pulley must come off and the stock single-groove one left in place.
 
-![](https://svdefiant.com/images/crank-pulley-stock.jpg)
+<img src="https://svdefiant.com/images/crank-pulley-stock.jpg" alt="current/stock alternator pulley" width="50%"/>
 
 ### Oil
 

@@ -30,16 +30,16 @@ A single AGM starter battery in a battery box under the engine bed (Interstate 2
 
 ### Stock Alternator Reinstall (In Progress)
 
-**Reinstall planned 2026-05-14** — **Photo added 2026-05-15**
+**Reinstall planned 2026-05-14** — **Photo taken 2026-05-15**
 
-<img src="https://svdefiant.com/images/alternator-swap-may15.jpg" alt="Engine electrical bay - alternator swap" width="100%" />
+Engine electrical bay, May 15 2026 — stock alternator reinstall underway.
 
 - Return to OEM alternator (Yanmar 4JH2E stock unit)
 - Required mods:
   - **Sleeve fabrication** — alternator mount needs to sit in a sleeve to align properly
   - **Wire harness connector replacement** — original connector damaged/unsuitable
 - SG200 SmartShunt installation deferred pending alternator decision
-- **May 15**: Stock alternator reinstall underway (see photo above)
+- **May 15**: Stock alternator reinstall underway
 
 ### Battery Monitoring — SG200 SmartShunt (Deferred)
 

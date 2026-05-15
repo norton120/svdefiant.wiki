@@ -2,12 +2,17 @@
 
 - **Yanmar 4JH2E**, 50 hp inboard, freshwater-cooled diesel
 - Repowered 1998 (current engine)
-- Serpentine belt conversion driving the Balmar 120A alternator
+- **Crank pulley:** stock single-groove (confirmed correct for stock alternator setup)
+- **Alternator:** stock Yanmar 55A Hitachi (reverting from Balmar 120A serpentine conversion)
 
 ### Oil
 
 - **Capacity (with filter): 4.8 L (5.1 qt)**
 - **Grade: Chevron Delo 400 XLE 15W-40 CK-4** (or any 15W-40 CD or higher)
+
+### Serpentine Conversion Notes
+
+The previous owner installed a Balmar 120A with serpentine belt conversion. This has been removed. The crank pulley is the stock single-groove Yanmar part — not a multi-groove conversion pulley. The conversion kit (PK-4JH2-E or Balmar 48-YSP-4JH-E) slips a multi-groove pulley over the stock one using extra bolt holes. When removing the conversion, the multi-groove pulley must come off and the stock single-groove one left in place.
 
 # Coolant System
 - Groco filter and main thru hull are in the quarterbirth forward panel.
@@ -18,7 +23,7 @@
 
 Front top of the motor. When replacing drain all the coolant out of the elbow (you won't get a good gasket seal otherwise). 
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/2ec97f06-ad66-4f67-bfca-3a5b373238c6" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/2ec97f06-ad66-4f7b-373238c6" />
 
 You have to get all that gunk out, including the thin paper ring gasket that looks like it should be rubber. **Tip:** put a paper towel in there and run a shop vac right at it while you scrape to keep the gunk from getting in there and clogging the exchanger. 
 

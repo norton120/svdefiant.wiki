@@ -19,37 +19,38 @@ A single AGM starter battery in a battery box under the engine bed (Interstate 2
 
 ## Charging System
 
-### Alternator
+### Balmar Alternator Install (Failed)
 
-- **Balmar 120A** with **MC-618 external regulator** (installed 2026-05-13, upgrade from MC-614)
+**Installed 2026-05-13** — **Removed same day**
+
+- **Balmar 120A** with **MC-618 regulator** (upgrade from MC-614)
 - Serpentine belt conversion on the Yanmar 4JH2E
-- Currently only feeds the starter battery (oversized for a single AGM)
-- **Harness note (2026-05-13)**: 2 sense wires had cracked connector on alternator side — replaced with spade connectors as temporary fix. Next belt service should crimp in Deutsch connector for long-term reliability.
+- **Issue**: MC-618 regulator was DOA (dead on arrival). Balmar tech support instructed RMA.
+- **Action**: Removed alternator, shunt, and regulator. Returning to stock alternator.
 
-### Planned upgrade
+### Stock Alternator Reinstall (In Progress)
 
-- Add a **Victron DC-DC charger** to feed the house bank.
+**Reinstall planned 2026-05-14**
 
-### Battery Monitoring — SG200 SmartShunt + MC-618 Regulator
+- Return to OEM alternator (Yanmar 4JH2E stock unit)
+- Required mods:
+  - **Sleeve fabrication** — alternator mount needs to sit in a sleeve to align properly
+  - **Wire harness connector replacement** — original connector damaged/unsuitable
+- SG200 SmartShunt installation deferred pending alternator decision
 
-**Installed 2026-05-13**
+### Battery Monitoring — SG200 SmartShunt (Deferred)
+
+**Order placed 2026-05-13** — **Installation pending**
 
 - **SG200 Battery Monitor Kit** (Balmar)
   - SmartShunt: 350A continuous, 12V-48V compatible
   - Color Display (2.0625" cutout, IP65 front-rated)
   - Bluetooth Gateway (SG2-0300) for mobile app access
   - SmartLink network supports up to 32 devices
+- **Status**: Parts ordered, installation deferred until charging system finalized
 
-- **MC-618 Regulator** (upgrade from MC-614)
-  - External regulator for Balmar alternators
-  - Configurable charge profiles for LiFePO₄, AGM, flooded, gel
-  - Temperature compensation
+## Planned upgrade
 
-- **Configuration notes**:
-  - Chemistry: LiFePO₄ (code 05)
-  - SmartShunt mounted in dry location, close to battery bank
-  - All loads/sources must terminate at or before the "CABLE" end of shunt
-  - Aux voltage leads (AUX-1, AUX-2) for starter battery monitoring
-  - Fuse required on 60" positive power lead (within 6" of battery)
+- Add a **Victron DC-DC charger** to feed the house bank.
 
 ## Inverter/Charger

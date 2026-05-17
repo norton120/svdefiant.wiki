@@ -11,6 +11,14 @@ The previous owner installed a Balmar 120A with serpentine belt conversion. This
 
 <img src="https://svdefiant.com/images/crank-pulley-stock.jpg" alt="current/stock alternator pulley" width="50%"/>
 
+### Engine Bay Clearances
+
+The engine sits in a baking-pan-shaped recess in the bilge:
+- **Pan dimensions:** 18" long × 14" wide × 7" deep (to bottom of motor)
+- **Usable clearance under motor:** 4" (pan sides come up, reducing working space)
+
+Good to know for oil drain pans, drip trays, and any work requiring access underneath.
+
 ### Oil
 
 - **Capacity (with filter): 4.8 L (5.1 qt)**

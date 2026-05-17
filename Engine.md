@@ -17,6 +17,8 @@ The engine sits in a baking-pan-shaped recess in the bilge:
 - **Pan dimensions:** 18" long × 14" wide × 7" deep (to bottom of motor)
 - **Usable clearance under motor:** 4" (pan sides come up, reducing working space)
 
+![Engine bay clearance](https://svdefiant.com/images/engine-bay-clearance.jpg)
+
 Good to know for oil drain pans, drip trays, and any work requiring access underneath.
 
 ### Oil

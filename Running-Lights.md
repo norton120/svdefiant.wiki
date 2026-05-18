@@ -1,4 +1,5 @@
 The running lights are both Seaflo Regular (non-mini) LED units, white in the stern and black on the bow (white is backordered). 
+
 <img width="50%" alt="nav" src="https://github.com/user-attachments/assets/7febe2b1-ae86-4aef-8d22-aefdd6d101b3" />
 
 <img width="50%" alt="light!" src="https://github.com/user-attachments/assets/6c5ecade-dfb2-48c4-b50c-9af4b3a5ebe4" />

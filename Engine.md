@@ -25,6 +25,7 @@ Good to know for oil drain pans, drip trays, and any work requiring access under
 
 - **Capacity (with filter): 4.8 L (5.1 qt)**
 - **Grade: Chevron Delo 400 XLE 15W-40 CK-4** (or any 15W-40 CD or higher)
+- **Filler cap:** Yanmar 124160-01751 (32.5mm thread, includes O-ring)
 
 # Coolant System
 - Groco filter and main thru hull are in the quarterbirth forward panel.

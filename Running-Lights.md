@@ -1,4 +1,4 @@
-The running lights are both Seaflo Regular (non-mini) LED units, white in the stern and black on the bow (white is backordered). 
+The running lights are both Seaflo Regular (non-mini) LED units, white in the stern and black on the bow (white is backordered). Varnish will be here this week to seal them up.
 
 <img width="50%" alt="nav" src="https://github.com/user-attachments/assets/7febe2b1-ae86-4aef-8d22-aefdd6d101b3" />
 

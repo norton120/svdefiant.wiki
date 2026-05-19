@@ -1,7 +1,7 @@
 # Service Log
 
 ## 2026-05-19
-- **Engine oil change** — Chevron Delo 400 SDE 15W-40, 4.8L with filter. (Yanmar 4JH2E)
+- **Engine oil change** — Chevron Delo 400 SDE 15W-40, 4.8L with filter. (Yanmar 4JH2E, 2933 hrs)
 - **Engine coolant flush & refill** — Prestone Platinum Blue antifreeze.
 
 ---

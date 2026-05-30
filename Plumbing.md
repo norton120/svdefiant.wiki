@@ -15,7 +15,7 @@ Plastimo bladder tank cap O-rings can fail after sub-freezing temperatures (rubb
 
 - **Diverter**: Jabsco 45490-1000 Y-valve (food-safe — polypropylene + stainless). Used once in waste service then dead pump; cleaned with vinegar soak + dilute bleach rinse before drinking-water service.
 - **Catchment route**: scupper diverter defaults to overboard; manual switch to tank fill after pre-rain line flush.
-- **Pre-tank filter**: Pentek 10" standard polypropylene housing (NSF-61) with 50-micron washable cartridge (R50 / P50 — Pentek 158098).
+- **Pre-tank filter**: Pentek 158196 #10 slim line housing (1/2" ports) with **Pentek R50** washable 50µ cartridge. Mounted on tank outlet before pump.
 
 ## Drinking water
 

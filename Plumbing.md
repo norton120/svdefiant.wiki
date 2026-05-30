@@ -19,8 +19,8 @@ Plastimo bladder tank cap O-rings can fail after sub-freezing temperatures (rubb
 
 ## Drinking water
 
-- **Post-tank polish**: Frizzlife SW10 compact single-stage on the drinking tap (combined sediment + carbon block, NSF 42/53). Simpler than the SK99.
-- **UV sterilization**: Envig LED UV (or iSpring UVF11A) inline after the SW10. Wired to run with the pump (flow-controlled). Instant-on, no bulb replacement.
+- **Post-tank polish**: Frizzlife SW10 compact single-stage (NSF 42/53) on the drinking fountain only.
+- **UV sterilization**: **HQUA-OWS-6** 25W 120V inline, 1/2" MNPT inlet/outlet. Flow-controlled, wired to run with pump. Comes with 2 lamps (1 installed, 1 spare). Replace every ~9,000 hours.
 
 ## Galley sink (rebuild pending)
 

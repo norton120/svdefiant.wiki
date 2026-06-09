@@ -35,6 +35,7 @@ The mast came down for a full going-over in 2019:
 - Vertical drop from that block straight down to the mast: **30'**
 - Cable: **5/16" wire (8 mm), 1x19**
 - Lower terminal: **Sta-Lok long stud + 1x19 wedge socket** (replacing original swage)
+- Turnbuckle: original **Hayn** — the long stud threads directly into it, no change
 - Original swage dimensions (for reference): 13.55mm at cable, 16.65mm at base — logged 2026-05-11
 
 ## Winches + Spars

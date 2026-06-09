@@ -33,9 +33,9 @@ The mast came down for a full going-over in 2019:
 
 - Stay length, top of mid block/sheave to top of swage: **32' 8"**
 - Vertical drop from that block straight down to the mast: **30'**
-- Cable: **5/16" wire (8 mm)**
-- Lower terminal: **HAYN 12S16R stud**
-- **Swage fitting dimensions**: 13.55mm at cable, 16.65mm at fattenest part (bottom) — logged 2026-05-11
+- Cable: **5/16" wire (8 mm), 1x19**
+- Lower terminal: **Sta-Lok long stud + 1x19 wedge socket** (replacing original swage)
+- Original swage dimensions (for reference): 13.55mm at cable, 16.65mm at base — logged 2026-05-11
 
 ## Winches + Spars
 

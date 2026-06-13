@@ -15,6 +15,8 @@
 
 Plastimo bladder tank cap O-rings can fail after sub-freezing temperatures (rubber stiffens, loses elasticity). Symptoms: caps leak no matter how tight after refill. **Fix**: replace O-rings with new Buna-N or EPDM, apply silicone grease, warm parts to ambient before reseating. Cost: ~$2–5 in O-rings.
 
+- **Accumulator tank:** SEAFLO SFAT-075-125-01 (0.75L / 23.5 oz bladder, 125 psi max, 1/2" MNPT ports). Installed inline on pump outlet. Pre-charge set ~3 psi below pump cut-in (typically 22 psi for 25/40 psi pump).
+
 ## Rainwater catchment
 
 - **Diverter**: Jabsco 45490-1000 Y-valve (food-safe — polypropylene + stainless). Used once in waste service then dead pump; cleaned with vinegar soak + dilute bleach rinse before drinking-water service.

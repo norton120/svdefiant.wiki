@@ -53,8 +53,8 @@ The mast came down for a full going-over in 2019:
 | Staysail sheets | white with red/green tracers | 3/8" (10mm) | ~45' ea (rough) | _beat_. need to be replaced. |
 | Main halyard/sheet | white with red tracer | 1/2" | ? | pretty solid |
 | Downhaul | pink | 1/4" | ? | _very beat_. Must be replaced soon! |
-| Jib furling line | ❓ | ❓ | ❓ | needs replacement |
-| Staysail running rigging | ❓ | ❓ | ❓ | plan: copy current rig with new lines, but **much shorter** (currently at least 2× too long) |
+| Jib furling line | white/blue tracer |  | ❓ | trimmed and re-whipped 06/26 |
+| Staysail running rigging | black | 5/16 | 75' | New New England Ropes Sta-set purchased 06/26 |
 
 ### Sheet routing
 

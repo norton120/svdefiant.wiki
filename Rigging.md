@@ -21,7 +21,7 @@ These are the foundation for sail purchase, replacement furler sizing, and any p
 ### 2019 mast unstep / refit
 
 The mast came down for a full going-over in 2019:
-- New standing rigging with **Hi-Lock fittings**
+- New standing rigging with standard swage fittings
 - New sheaves
 - New halyards
 - New mast wiring
@@ -30,7 +30,7 @@ The mast came down for a full going-over in 2019:
 - Mast and step corrosion removed; both coated with POR-15
 
 ### Inner forestay (staysail)
-
+- Swage replaced with Sta-Lok with the Reefurl furler - 5/16" (8mm) cable, standard 1/2" stud threaded into original turnbuckle
 - Stay length, top of mid block/sheave to top of swage: **32' 8"**
 - Vertical drop from that block straight down to the mast: **30'**
 - Cable: **5/16" wire (8 mm), 1x19**

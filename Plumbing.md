@@ -43,6 +43,7 @@ Plastimo bladder tank cap O-rings can fail after sub-freezing temperatures (rubb
 
 ## Waste
 
+Detailed breakdown on [[The Head]] page - see that for more.
 - **Electroscan** macerator with dedicated 12V WattCycle battery (see [[Electrical]]). No holding tank — Electroscan treats and discharges directly.
 - Salt-tank overflow drains into the general sump pump (shared with shower drain and HVAC condensate — see [[HVAC]]).
 

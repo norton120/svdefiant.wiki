@@ -17,6 +17,7 @@
 - [[Connectivity]]
 - [[Home-Assistant]]
   - [[Vessel-Management-System]]
+    - [[Fuel-level-sensors]]
   - [[Pi-Provisioning]]
   - [[Pi-Monitoring]]
 - [[Entertainment]]

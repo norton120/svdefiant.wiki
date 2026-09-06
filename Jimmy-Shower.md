@@ -1,5 +1,8 @@
 *Cleaning up like a human being while living onboard.* &#x1f6bf;
 
+> [!INFO]
+> This is now Patent Pending! USPTO File Number `64 149 231`
+
 > Turning a gallon of fresh water and 100Wh into a hot, every-day shower.
 
 <video src="jimmy-shower/tobias-shower.mp4" autoplay muted loop playsinline width="497" aria-label="Nevernude shower"></video>

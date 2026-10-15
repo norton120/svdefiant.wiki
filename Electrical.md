@@ -60,7 +60,7 @@ Engine electrical bay, May 15 2026 — stock alternator reinstall underway.
 
 - **4 × Victron SmartSolar MPPTs** (2 × 100/30, 1 × 100/50, 1 × 75/15). They stay in the lazarette near the panels.
 - **Wind generator**, metered by a Victron SmartShunt.
-- **Victron DC-DC charger** feeding the house bank from engine charging (model ❓).
+- **Victron Orion XS 12/12-50A** DC-DC charger ("Engine to House Bank"), feeding the house bank from engine charging.
 
 All of these are wired to a dedicated **Venus OS Pi**, because Bluetooth Instant Readout was unreliable. Their production data flows into Signal K. Which MPPT serves which panel (port/starboard, bimini/davits) still needs mapping, so that port-vs-starboard output can be compared.
 

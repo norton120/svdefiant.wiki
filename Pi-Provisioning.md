@@ -60,7 +60,7 @@ vcgencmd get_throttled                                # should print throttled=0
 - ✅ `ironclaw.local` (EEPROM update flashed; takes effect on next reboot)
 - ✅ `openplotter.local`
 - ❓ `salonviewscreen.local` — confirm during next visit
-- ❓ Venus OS Pi — Venus OS isn't Raspberry Pi OS; confirm whether these apply
+- ➖ Venus OS Pi — not applicable: powered directly off the battery/solar bus through a buck converter, read-only disk, no power management
 - ~~`homeassistant.local`~~ — retired 2026-10-14
 
 ## Cross-refs

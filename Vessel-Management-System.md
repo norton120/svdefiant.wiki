@@ -26,7 +26,9 @@ The solar / charging plane. A Raspberry Pi 5 running Victron Venus OS, with the 
 
 - 4 × Victron SmartSolar MPPTs (2 × 100/30, 1 × 100/50, 1 × 75/15)
 - Victron SmartShunt on the wind generator
-- Victron DC-DC charger (engine charging → house bank)
+- Victron Orion XS 12/12-50A DC-DC charger (engine charging → house bank)
+
+It is powered straight off the battery/solar production bus through a buck converter, and it runs from a read-only disk, so it needs no power management or clean shutdown.
 
 Signal K pulls everything from it over MQTT (TLS), using `signalk-venus-plugin`.
 
@@ -80,6 +82,7 @@ Battery keys: `bank1a` `bank1b` `bank1c` `bank2a` `bank2b` `bank2c` `bank3-1` `b
 | `electrical.solar.<id>.*` | Per-MPPT panel power, yield, charge state |
 | `electrical.venus.totalPanelPower` | Total solar watts |
 | `electrical.dcsource.<id>.*` | Wind generator (via its SmartShunt) |
+| `electrical.alternator.<id>.*` | DC-DC charger (engine → house bank): power, current, input, charging mode |
 | `tanks.fuel.0.currentLevel` | Diesel level (ratio 0–1) |
 
 Readings go to `null` when a device stops reporting, so stale values never linger on screen.

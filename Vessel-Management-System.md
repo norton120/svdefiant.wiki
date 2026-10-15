@@ -24,7 +24,7 @@ A **warm standby** is planned as a replica of this Pi. Data feeds are designed s
 
 The solar / charging plane. A Raspberry Pi 5 running Victron Venus OS, with the charging sources **wired directly** to it. Victron Bluetooth (Instant Readout) proved too unreliable.
 
-- 4 × Victron SmartSolar MPPTs (2 × 100/30, 1 × 100/50, 1 × 75/15)
+- 4 × Victron SmartSolar MPPTs: Port Bimini and Starboard Bimini (100/30 each), Port Davits (100/50), Starboard Davits (75/15)
 - Victron SmartShunt on the wind generator
 - Victron Orion XS 12/12-50A DC-DC charger (engine charging → house bank)
 
@@ -79,7 +79,8 @@ Battery keys: `bank1a` `bank1b` `bank1c` `bank2a` `bank2b` `bank2c` `bank3-1` `b
 |---|---|
 | `electrical.batteries.<key>.capacity.stateOfCharge` | Battery SoC (ratio 0–1) |
 | `electrical.batteries.<key>.current` / `.power` / `.voltage` | A / W / V. Positive = charging |
-| `electrical.solar.<id>.*` | Per-MPPT panel power, yield, charge state |
+| `electrical.batteries.<key>.bmsProblemCode` | Raw BMS status/problem code (0 = nothing set) |
+| `electrical.solar.<name>.*` | Per-MPPT panel power, yield, charge state. `<name>` is `portBimini`, `portDavits`, `starboardBimini` or `starboardDavits` |
 | `electrical.venus.totalPanelPower` | Total solar watts |
 | `electrical.dcsource.<id>.*` | Wind generator (via its SmartShunt) |
 | `electrical.alternator.<id>.*` | DC-DC charger (engine → house bank): power, current, input, charging mode |
@@ -93,9 +94,11 @@ Faults are raised as standard Signal K notifications. Each fault must persist fo
 
 | Notification | Raised when |
 |---|---|
-| `notifications.electrical.batteries.<key>.bmsFault` | The BMS reports a non-zero problem code. The code is included in the message. |
+| `notifications.electrical.batteries.<key>.bmsFault` | The BMS reports a problem code with a fault bit set. The code is included in the message. |
 | `notifications.electrical.batteries.<key>.notReporting` | No reading from that battery |
 | `notifications.tanks.fuel.0.senderFault` | The fuel sender reads out of range (open circuit, short, or chafed wire) |
+
+The BMS problem-code bits aren't documented by the manufacturer. Two of them (`0x0400`, `0x0100`) show up on healthy batteries sitting at 100%, so they are treated as "full" status flags and don't raise an alarm. Any other bit does. The raw code is always visible at `bmsProblemCode`.
 
 ### Battery wall
 
@@ -107,7 +110,8 @@ AvNav has a **Power** page on dashboard page 4, in layout `user.defiant`. It sho
 
 - **Battery wall**: SoC %, total charge (▲) / discharge (▼) watts, and a warning if fewer than 9 batteries are reporting.
 - **Each battery**: SoC % and charge/discharge watts.
-- **Solar**: total watts plus each MPPT.
+- **Solar**: total watts, port vs. starboard watts and which side is ahead (to know when to move the boom), plus each MPPT by name.
+- **DC/DC (engine)**: charging watts and mode (`off` when the engine isn't running).
 - **Fuel**: %.
 
 To use it on a device, open AvNav, go to **Settings → Layout → `user.defiant`** and tap dashboard page **4**. The layout is chosen per browser. The widget source is in `defiant-analogs/openplotter/avnav/`.
@@ -116,7 +120,6 @@ To use it on a device, open AvNav, go to **Settings → Layout → `user.defiant
 
 - **Operational state**: location name, mode (underway / anchored / docked …), destination and ETA. The `defiant state` CLI falls back to its local cache.
 - **Auto mode detection**: shore power → docked, sustained SoG → underway.
-- **Port vs. starboard solar comparison** (to know when to move the boom). This needs the MPPT → panel location mapping first.
 - **Cerbo data**: MultiPlus and shore power, as above.
 - **Per-Pi health metrics**: see [[Pi-Monitoring]].
 - **Propane level**: the Mopeka sensor was read by HA over BLE.

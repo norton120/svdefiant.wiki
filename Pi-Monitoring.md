@@ -1,4 +1,7 @@
-Per-host health metrics (CPU, memory, temperature, disk, uptime, network throughput) reported from each onboard Raspberry Pi to the Home Assistant MQTT broker. Discovery messages auto-create one HA device per host, so adding a new Pi to the fleet requires no HA-side configuration.
+> [!WARNING]
+> **Currently broken.** The MQTT broker this reports to ran on the Home Assistant Pi, which was retired on 2026-10-14. The cron jobs still run, but nothing receives the data. Pick a new target (e.g. a broker on the OpenPlotter Pi feeding Signal K) or remove the cron entries. The recipe below is kept for reference.
+
+Per-host health metrics (CPU, memory, temperature, disk, uptime, network throughput) were reported from each onboard Raspberry Pi to the Home Assistant MQTT broker. Discovery messages auto-create one HA device per host, so adding a new Pi to the fleet requires no HA-side configuration.
 
 ## Tooling
 
@@ -73,5 +76,5 @@ Then check HA → Settings → Devices → MQTT — the host should show up by h
 
 ## Cross-refs
 
-- Broker, MQTT integration, dashboard: [[Home-Assistant]]
+- Former broker / HA side: [[Home-Assistant]] (retired)
 - LAN topology / Pi inventory: [[Connectivity]]

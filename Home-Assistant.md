@@ -1,64 +1,37 @@
-HA is the central data plane for sensors and monitoring on Defiant. It cuts across [[Electrical]], [[Nav]], [[Engine]], and [[Plumbing]].
+> [!IMPORTANT]
+> **Retired 2026-10-14.** The Home Assistant Pi died and was not restored. Defiant now runs on **Signal K / OpenPlotter** alone, and the planned warm standby is an OpenPlotter replica, not an HA one. For the current setup, see [[Vessel-Management-System]].
 
-## Hardware
+This page records what HA used to do, and where each job went.
 
-- **Raspberry Pi 4** running **HAOS**, at the nav desk on the shared 5V rail (alongside the other nav-desk Pis — see [[Nav]] / [[Interior]]).
+## What HA did → where it went
 
-## Sensors / devices
+| HA job | Now |
+|---|---|
+| Central data store for sensors | **Signal K** on the OpenPlotter Pi |
+| Mosquitto MQTT broker for ESPHome / Victron / Signal K | Gone. ESP32s push straight to Signal K over UDP, and Victron data comes from the Venus OS Pi over MQTT |
+| ESPHome API client for the fuel sender | ESP32 → Signal K directly (see [[Fuel-Level-Sensors]]) |
+| Battery BMS data via the `bms_ble` integration and BLE proxies | 3 dedicated ESP32 BMS readers → Signal K |
+| Victron MPPT data (BLE Instant Readout, never reliable) | MPPTs wired to the Venus OS Pi → Signal K |
+| Victron Cerbo (MultiPlus, house-bank SmartShunt) via MQTT | ⏳ Not yet connected to Signal K. The house-bank shunt is no longer used for SoC anyway (it drifts); battery state comes from the BMSes |
+| LCARS dashboards (cb-lcars) | AvNav **Power** page (see [[Vessel-Management-System]] § Displays) |
+| Operational state: `defiant_*` helpers (location, mode, destination, ETA) | ⏳ Not replaced. The `defiant state` CLI uses its local cache only |
+| Automations: shore power → docked, SoG → underway, position sync | ⏳ Not replaced |
+| Per-Pi health metrics (`rpi-mqtt-monitor`) | ⏳ Broken. Its broker was on the HA Pi (see [[Pi-Monitoring]]) |
+| Propane level (Mopeka BLE) | ⏳ Not currently monitored |
+| BLE sensors (Lithium Core, etc.) | Dropped |
 
-### ESPHome on UART (ESP32 + ADS1115)
+The old HA setup scripts are kept for reference, not use, in [`scripts/ha_setup/`](https://github.com/norton120/svdefiant/tree/main/scripts/ha_setup) in the refit repo.
 
-Used for analog sensors with resistive senders / voltage dividers.
+## Ideas carried over
 
-- **Fuel sender** (resistive, 240–33Ω Wema-style): see [[Engine]]
-- **Water flow** (rainwater catchment + tank fills): see [[Plumbing]]
+These were HA-era plans that still apply under Signal K:
 
-### ESPHome on Ethernet
-
-For locations where WiFi is unreliable or off (e.g. spectrum-quiet engine room work):
-
-- ESP32 + W5500 module as a wired alternative
-- Device list ❓ (no wired devices currently deployed)
-
-### Per-circuit current monitoring (in-progress plan)
-
-Plan covered in [[Electrical]] § Per-circuit monitoring. Architecture:
-
-- ACS758 / ACS770 hall-effect sensors (50A or 100A variants) per circuit
-- ADS1115 ADCs aggregating multiple sensors
-- ESP32-C3 SuperMini → ESPHome → HA
-
-### Bluetooth proxies
-
-- **TP-Link UB500** USB BLE dongles via a powered USB hub
-- One dongle extended over USB-over-IP / Cat7 to the closet near the MPPTs (for Victron BLE Instant Readout — see [[Electrical]])
-
-### Victron via Cerbo MQTT
-
-- Cerbo GX → MQTT → HA. Carries SmartShunt and MultiPlus data. MPPT data still pending the BLE proxy path (see [[Electrical]]).
-
-### Propane tank
-
-- Capacitive sender on the Gas King tank
-- Template sensor for percentage display: `(states('sensor.<sender>') | float / <full_inches> * 100) | round(1)` (see [[Safety]])
-
-## Dashboard
-
-- **LCARS theme** (cb-lcars)
-- Screenshots / view layout ❓
-
-## Operational state (Defiant mode / location)
-
-HA is the canonical store for boat operational state — current location, mode (underway / anchored / moored / docked / hauled-out), destination and ETA. The entity layout, the auto-detection automations (shore-power → docked, SoG → underway), and the data flow from Signal K and the Victron Cerbo are documented on [[Vessel-Management-System]].
-
-## Per-Pi health metrics
-
-Each onboard Raspberry Pi runs `rpi-mqtt-monitor` as a `*/2 min` cron job, publishing CPU / memory / temperature / disk / uptime / net throughput as MQTT discovery messages. See [[Pi-Monitoring]] for the install recipe and host inventory.
+- **Per-circuit current monitoring**: ACS758 / ACS770 hall-effect sensors, with ADS1115 ADCs feeding an ESP32. These would now push to Signal K the same way the BMS nodes do. See [[Electrical]].
+- **Wired ESP32 (W5500 Ethernet)** for spots where WiFi is unreliable.
+- **Water flow** sensing for rainwater catchment and tank fills (see [[Plumbing]]).
+- **Engine ESP32**: running, temp, oil pressure, RPM.
 
 ## Cross-refs
 
-- Vessel-wide integration overview: [[Vessel-Management-System]]
-- Network architecture: [[Connectivity]]
-- Media stack: [[Entertainment]]
-- Per-Pi health metrics: [[Pi-Monitoring]]
-- Calibration values for Victron devices: [[Electrical]]
+- Current architecture: [[Vessel-Management-System]]
+- Network: [[Connectivity]]

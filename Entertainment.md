@@ -53,7 +53,7 @@ This happens in a containerized stack with soft polling; when _Defiant_ connects
 ### Network / cross-refs
 
 - LAN architecture, switch, key device IPs: see [[Connectivity]]
-- HA infra: see [[Home-Assistant]]
+- Boat data / sensors: see [[Vessel-Management-System]]
 - Nav desk hardware layout: see [[Nav]] / [[Interior]]
 
 ## Sporting Goods

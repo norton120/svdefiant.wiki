@@ -37,8 +37,10 @@ Battery → 20A fuse → 12 AWG → Orion-Tr 12/12-18
 - Key services:
   - ✅ boatflix (Jellyfin server + samba NAS) 
   - ✅ salonviewscreen (MPD/myMPD, Jellyfin client)
-  - ✅ homeassistant
-  - ✅ openplotter
+  - ✅ openplotter (Signal K, the boat's data hub)
+  - ✅ Venus OS Pi (Victron solar/wind/DC-DC)
+  - ✅ 4 × ESP32 sensor nodes (battery BMSes, fuel) on WiFi
+  - ~~homeassistant~~ (retired 2026-10-14)
   - [ ] NUT server (switches for other services)
   - [ ] Ironclaw isolated 
 
@@ -46,4 +48,4 @@ Battery → 20A fuse → 12 AWG → Orion-Tr 12/12-18
 
 - Nav-desk hardware: [[Nav]] / [[Interior]]
 - Media stack: [[Entertainment]]
-- HA infrastructure: [[Home-Assistant]]
+- Boat data / sensors: [[Vessel-Management-System]]

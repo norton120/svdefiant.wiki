@@ -45,6 +45,6 @@ Free voluntary inspection by USCG Auxiliary members. Schedule via [cgaux.org/vsc
 
 - **Gas King** LPG tank — new (purchased December 2025), replaces the aluminum tank from the 2022 listing
 - Propane sensor installed on tank (2026-03) — capacitive sender reads inches of remaining gas
-- HA percentage display via template sensor: `(states('sensor.<sender>') | float / <full_inches> * 100) | round(1)`
+- Level was displayed in Home Assistant; not monitored onboard since HA was retired (2026-10-14)
 - **12V normally-open solenoid** with the switch mounted forward of the stove (closes the line when de-energized)
 - Regulator + line inspection date ❓

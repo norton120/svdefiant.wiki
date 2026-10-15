@@ -13,6 +13,10 @@ Three different capacity numbers are all valid for different things:
 - Main house bank is in starboard salon (relocated from lazarette — see [[Interior]] for rationale & layout)
 - Main house battery box is King StarBoard
 
+### Monitoring
+
+Each battery's own BMS is the source of truth. Three ESP32s (one per 3-battery cluster) read the BMSes over Bluetooth and push state of charge, current, power and voltage to Signal K. The whole-bank figure is the mean SoC and summed power of the 9. BMS faults and batteries that stop reporting raise Signal K alarms. The Cerbo's house-bank SmartShunt is **not** used for SoC, because it drifts badly over time. See [[Vessel-Management-System]].
+
 ## Engine Electrical
 
 A single AGM starter battery in a battery box under the engine bed (Interstate 27M-XHD, 100Ah).
@@ -52,8 +56,12 @@ Engine electrical bay, May 15 2026 — stock alternator reinstall underway.
   - SmartLink network supports up to 32 devices
 - **Status**: Parts ordered, installation deferred until charging system finalized
 
-## Planned upgrade
+## Solar, wind and DC-DC
 
-- Add a **Victron DC-DC charger** to feed the house bank.
+- **4 × Victron SmartSolar MPPTs** (2 × 100/30, 1 × 100/50, 1 × 75/15). They stay in the lazarette near the panels.
+- **Wind generator**, metered by a Victron SmartShunt.
+- **Victron DC-DC charger** feeding the house bank from engine charging (model ❓).
+
+All of these are wired to a dedicated **Venus OS Pi**, because Bluetooth Instant Readout was unreliable. Their production data flows into Signal K. Which MPPT serves which panel (port/starboard, bimini/davits) still needs mapping, so that port-vs-starboard output can be compared.
 
 ## Inverter/Charger

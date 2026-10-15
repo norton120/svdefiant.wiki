@@ -1,120 +1,127 @@
-The Vessel Management System (VMS) is the umbrella term for the Pi-based hardware/software stack that manages Defiant's operational state, sensors, and automation. It comprises three Raspberry Pis at the nav desk, the Victron Cerbo GX, and a network of MQTT and REST data flows that converge on Home Assistant as the single source of truth for boat state.
+The Vessel Management System (VMS) is the umbrella term for the Pi-based hardware/software stack that monitors Defiant's systems. **Signal K on the OpenPlotter Pi is the single source of truth for boat data.** Victron gear reports in through a Venus OS Pi, and ESP32 sensor nodes report in directly.
+
+> [!NOTE]
+> **Home Assistant was retired on 2026-10-14**, after its Pi4 died. It was not restored and is not being run in parallel: everything it did is moving to OpenPlotter / Signal K. See [[Home-Assistant]] for what it used to do and what has or hasn't been replaced yet.
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/843ccdfa-a1ed-45bf-952e-8fe42877e1d8" />
 
-**The stack assembled in the nav desk**
+**The stack assembled in the nav desk** (photo predates the HA retirement)
 
 ## Hosts
 
-### Home Assistant Pi (HAOS)
-
-The state plane. See [[Home-Assistant]] for hardware and sensor details.
-
-- Standard HA web UI / REST API; the `defiant` CLI uses the REST API for state reads/writes.
-- Hosts the Mosquitto MQTT broker that all onboard sensor publishers feed into.
-- Long-lived access tokens issued from the HA profile page for programmatic clients.
-
 ### OpenPlotter Pi (Pi 5 + MacArthur HAT)
 
-The navigation plane. See [[Nav]] for AIS / N2K / autopilot wiring.
+The data plane and the navigation plane. See [[Nav]] for AIS / N2K / autopilot wiring.
 
-- Signal K with the `signalk-mqtt-home-assistant` plugin (despite the name, it publishes RAW SK deltas — not HA-discovery configs — see [[Nav]] § Signal K → HA bridge).
-- Publishes `navigation.position`, `navigation.speedOverGround`, `navigation.courseOverGroundTrue` to bare MQTT topics on the HA broker; minimum interval 60 s.
+- **Signal K** server. All boat data lands here.
+- **AvNav** chartplotter. It also has a custom **Power** dashboard page (see [Displays](#displays)).
+- **KIP** and **Node-RED** (via `signalk-node-red`) are installed for future dashboards and logic.
 - Mirrors the chartplotter view to the helm tablet.
 
-### Ironclaw agent Pi
+A **warm standby** is planned as a replica of this Pi. Data feeds are designed so that both Pis can receive them at once (see below).
 
-The agent plane. Headless Pi 5 running an [ironclaw](https://github.com/nearai/ironclaw) instance ("Stubb", First Mate persona aboard Defiant) with telegram + web channels.
+### Venus OS Pi (Pi 5)
 
-- Reaches HA over the LAN for state queries via the `defiant` CLI.
-- Reachable remotely via Tailscale Funnel (deploy / hostname details kept out of this wiki).
+The solar / charging plane. A Raspberry Pi 5 running Victron Venus OS, with the charging sources **wired directly** to it. Victron Bluetooth (Instant Readout) proved too unreliable.
+
+- 4 × Victron SmartSolar MPPTs (2 × 100/30, 1 × 100/50, 1 × 75/15)
+- Victron SmartShunt on the wind generator
+- Victron DC-DC charger (engine charging → house bank)
+
+Signal K pulls everything from it over MQTT (TLS), using `signalk-venus-plugin`.
 
 ### Victron Cerbo GX
 
-The energy plane.
+The inverter/charger plane. It holds the MultiPlus and a SmartShunt on the house bank.
 
-- Multi/SmartShunt data via the Cerbo's built-in MQTT (HA broker).
-- `sensor.gx_device_ac_active_input_source` is the canonical shore-power signal (`unknown | grid | generator | shore_power | not_connected`); MPPT data still pending the BLE proxy path (see [[Electrical]]).
+- The house-bank SmartShunt is **not** used for state of charge, because it drifts badly over time. Battery state comes from the batteries' own BMSes instead (see below).
+- It is **not yet connected to Signal K**. The Venus plugin talks to only one Venus device, and that is the Pi 5. Shore-power and MultiPlus alarm data are therefore currently visible only on the Cerbo itself.
 
-## Operational state — the `defiant_*` entities
+### ESP32 sensor nodes
 
-HA is the source of truth for everything the agent and any future dashboards need to know about the boat:
+Four ESP32s running [ESPHome](https://esphome.io). Firmware and config are in [`norton120/defiant-analogs`](https://github.com/norton120/defiant-analogs).
 
-| Field | HA entity | Source | Domain |
-|---|---|---|---|
-| Latitude | `input_number.defiant_latitude` | Auto-fed by Signal K (~60 s) | `input_number` |
-| Longitude | `input_number.defiant_longitude` | Auto-fed by Signal K (~60 s) | `input_number` |
-| Location name | `input_text.defiant_location_name` | Manual | `input_text` |
-| Mode | `input_select.defiant_mode` | Auto-set by automations (or manual) | `input_select` |
-| Destination | `input_text.defiant_destination` | Manual (only meaningful when mode=underway) | `input_text` |
-| Destination lat/lon | `input_number.defiant_destination_latitude/_longitude` | Manual | `input_number` |
-| ETA | `input_datetime.defiant_eta` | Manual | `input_datetime` |
+| Node | Reads |
+|---|---|
+| `defiant-analogs` | Diesel fuel sender (see [[Fuel-Level-Sensors]]) |
+| `defiant-bms-bank1` | Battery cluster I: 3 WattCycle BMSes over BLE |
+| `defiant-bms-bank2` | Battery cluster II: 3 WattCycle BMSes over BLE |
+| `defiant-bms-bank3` | Battery cluster III: 3 WattCycle BMSes over BLE |
 
-Mode enum values: `underway | anchored | moored | docked | hauled-out | unknown`.
+Each BMS node talks to exactly its 3 batteries. Three simultaneous BLE connections is the reliable ceiling for one ESP32 radio, and it lines up with the 3 × 3 cluster layout (see [[Interior]]).
 
-### Live SK telemetry (read-only, not part of canonical state)
+The nodes push readings straight to Signal K as **UDP broadcast** deltas, using a small custom ESPHome component (`components/signalk`). Because it is a broadcast, every Signal K server on the LAN gets the same feed with no per-server config, including the future standby.
 
-Created by the Signal K → HA bridge via MQTT discovery; used by automations and exposed for any consumer that wants raw nav data:
+### Agent Pi
 
-- `sensor.defiant_signal_k_defiant_latitude` (°)
-- `sensor.defiant_signal_k_defiant_longitude` (°)
-- `sensor.defiant_signal_k_defiant_speed_over_ground` (kn)
-- `sensor.defiant_signal_k_defiant_course_over_ground` (°, normalised 0–360)
-- `device_tracker.defiant_signal_k_defiant` (zone-friendly tracker for the HA UI)
-
-## Automations
-
-| Automation | Trigger | Action |
-|---|---|---|
-| `defiant_shore_power_docked` | `sensor.gx_device_ac_active_input_source` → `shore_power` or `grid`, mode != docked | Set mode = `docked` |
-| `defiant_shore_power_lost_notice` | shore power → `not_connected` while mode = docked | Logbook entry only — disconnect is ambiguous (underway / cord-pulled / hauled) |
-| `defiant_sync_signal_k_position_to_helpers` | SK lat/lon sensor change | Mirror to `input_number.defiant_latitude/_longitude` |
-| `defiant_sog_sustained_underway` | SoG > 1.0 kn for 5 min, mode != underway | Set mode = `underway` |
-| `defiant_sog_stopped_while_underway_notice` | SoG < 0.3 kn for 10 min while mode = underway | Logbook entry only — arrival type ambiguous |
-
-Two non-actions are deliberate:
-- **Mode auto-clear on shore-power loss**: disconnect could mean leaving the slip (underway), pulling the cord (still docked), or hauling out — auto-clearing would be wrong as often as right.
-- **Mode auto-clear on SoG drop**: arrival type (anchor / mooring / slip / drifting) cannot be inferred from SoG alone.
+Hosts the onboard AI agent. Its Home Assistant access went away with HA, and Signal K access is not wired up yet.
 
 ## Data flow
 
 ```
-NMEA 2000 / NMEA 0183 / GPS  ──→  OpenPlotter (Signal K)
-                                          │
-                                          ▼ MQTT (signalk-mqtt-ha plugin)
-                          navigation.position, .speedOverGround, .courseOverGroundTrue
-                                          │
-Cerbo GX ─────────→ MQTT ────────→  Mosquitto on HAOS Pi  ←──── ESPHome devices
-                                          │
-                                          ▼ HA MQTT discovery
-                              sensor.* / device_tracker.* / binary_sensor.*
-                                          │
-                                          ▼ automations
-                          input_select.defiant_mode, input_number.defiant_latitude, ...
-                                          │
-                                          ▼ REST
-                                  `defiant` CLI on ironclaw
+NMEA 2000 / NMEA 0183 / GPS / AIS ─────────────────────┐
+                                                       │
+MPPTs ×4, wind SmartShunt, DC-DC ─→ Venus OS Pi ─ MQTT ─┤
+                                                       ▼
+ESP32 nodes (9 BMSes, fuel) ── UDP broadcast ──→  Signal K (OpenPlotter)
+                                                       │
+                                                       ▼
+                                          AvNav (helm tablet, nav desk)
 ```
 
-## Repository support
+## Signal K paths
 
-Setup scripts and automation JSONs live in [`scripts/ha_setup/`](https://github.com/norton120/svdefiant/tree/main/scripts/ha_setup) in the refit repo:
+Battery keys: `bank1a` `bank1b` `bank1c` `bank2a` `bank2b` `bank2c` `bank3-1` `bank3-2` `bank3-3`. Cluster III's physical A/B/C order isn't mapped yet, so its batteries are numbered.
 
-- `create_helpers.py` — idempotent; creates the `defiant_*` helper entities via the HA WebSocket API.
-- `signalk_mqtt_discovery.py` — publishes retained MQTT discovery messages so HA picks up the SK MQTT topics as `sensor.defiant_signal_k_*` and `device_tracker.defiant_signal_k_defiant`.
-- `automations.json` / `automation_*.json` — one file per automation listed above.
+| Path | What |
+|---|---|
+| `electrical.batteries.<key>.capacity.stateOfCharge` | Battery SoC (ratio 0–1) |
+| `electrical.batteries.<key>.current` / `.power` / `.voltage` | A / W / V. Positive = charging |
+| `electrical.solar.<id>.*` | Per-MPPT panel power, yield, charge state |
+| `electrical.venus.totalPanelPower` | Total solar watts |
+| `electrical.dcsource.<id>.*` | Wind generator (via its SmartShunt) |
+| `tanks.fuel.0.currentLevel` | Diesel level (ratio 0–1) |
 
-The `defiant` CLI uses `HOME_ASSISTANT_ACCESS_TOKEN` from environment or repo `.env` to talk to HA.
+Readings go to `null` when a device stops reporting, so stale values never linger on screen.
 
-## Why HA is canonical (and not a TOML on the agent Pi)
+### Alarms
 
-HA already runs on the LAN with a UI, history, auth, and physical-world auto-detection (Victron, Signal K, ESPHome). Multiple consumers — the agent, future dashboards, automations, scripts on other Pis — read the same REST endpoint for free. Hand-rolling a TOML on the ironclaw filesystem would duplicate all of that and never get the auto-detection.
+Faults are raised as standard Signal K notifications. Each fault must persist for 60 s before it is raised, so brief glitches don't trigger it. Notifications clear automatically when the fault clears.
 
-The `defiant state` CLI keeps a write-through cache at `~/.defiant/state-cache.toml` so reads survive HA being briefly unreachable; writes always go to HA, and a write failure exits non-zero rather than silently caching (a write that only made it to the cache would desync from every other consumer).
+| Notification | Raised when |
+|---|---|
+| `notifications.electrical.batteries.<key>.bmsFault` | The BMS reports a non-zero problem code. The code is included in the message. |
+| `notifications.electrical.batteries.<key>.notReporting` | No reading from that battery |
+| `notifications.tanks.fuel.0.senderFault` | The fuel sender reads out of range (open circuit, short, or chafed wire) |
+
+### Battery wall
+
+The whole-bank ("battery wall") figure is the **mean SoC and summed power of the 9 BMSes**. It is computed by the AvNav Power widget and is not yet published back into Signal K as its own path.
+
+## Displays
+
+AvNav has a **Power** page on dashboard page 4, in layout `user.defiant`. It shows:
+
+- **Battery wall**: SoC %, total charge (▲) / discharge (▼) watts, and a warning if fewer than 9 batteries are reporting.
+- **Each battery**: SoC % and charge/discharge watts.
+- **Solar**: total watts plus each MPPT.
+- **Fuel**: %.
+
+To use it on a device, open AvNav, go to **Settings → Layout → `user.defiant`** and tap dashboard page **4**. The layout is chosen per browser. The widget source is in `defiant-analogs/openplotter/avnav/`.
+
+## Not yet replaced (was in Home Assistant)
+
+- **Operational state**: location name, mode (underway / anchored / docked …), destination and ETA. The `defiant state` CLI falls back to its local cache.
+- **Auto mode detection**: shore power → docked, sustained SoG → underway.
+- **Port vs. starboard solar comparison** (to know when to move the boom). This needs the MPPT → panel location mapping first.
+- **Cerbo data**: MultiPlus and shore power, as above.
+- **Per-Pi health metrics**: see [[Pi-Monitoring]].
+- **Propane level**: the Mopeka sensor was read by HA over BLE.
+- **Engine monitoring** (running, temp, oil pressure, RPM) is planned as a separate ESP32 project. Until then, DC-DC belt health is checked by eye.
 
 ## Cross-refs
 
-- HA hardware + sensor inventory: [[Home-Assistant]]
+- What HA used to do: [[Home-Assistant]]
 - Navigation hardware (AIS, N2K, autopilot, OpenPlotter): [[Nav]]
-- Network architecture (Starlink, LAN, switch): [[Connectivity]]
-- Victron / energy details: [[Electrical]]
+- Network architecture: [[Connectivity]]
+- Batteries, charging, Victron details: [[Electrical]]

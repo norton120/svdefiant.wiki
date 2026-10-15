@@ -36,7 +36,8 @@ This also serves as a technical log of sorts, and saves normal people the pain o
 - [[HVAC]] — diesel parking heater, central air handler
 - [[Nav]] — AIS, autopilot, plotter, radar, networking
 - [[Connectivity]] — Starlink, router, LAN
-- [[Home-Assistant]] — HA infra, ESPHome, monitoring
+- [[Vessel-Management-System]] — Signal K data hub, ESP32 sensors, battery/solar monitoring, alarms
+- [[Home-Assistant]] — retired 2026-10-14; what it did and where each job went
 - [[Entertainment]] — content, music, sporting goods
 - [[Hull-Deck]] — through-hulls, deck hardware, glasswork
 - [[Interior]] — cabinetry, settees, galley, V-berth, head

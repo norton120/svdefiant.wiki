@@ -51,17 +51,11 @@ Current mounts need replacement. See issue #73 for tracking.
 - Power: HAT supplies 12V to MAIANA via RJ45
 - Signal K: Serial app → enable UART0 → reboot → ttyAMA0 alias `maiana`, NMEA 0183, 38400 baud → Connections tab → Add to Signal K → AUTO
 
-### Signal K → Home Assistant bridge
+### Signal K as the boat's data hub
 
-The OpenPlotter Pi publishes raw Signal K deltas to the HAOS Pi's Mosquitto broker so the operational-state layer (mode auto-detection, position helpers, etc.) can consume them.
+Since Home Assistant was retired (2026-10-14), Signal K on this Pi is the single source of truth for all boat data, not just navigation. Victron charging data arrives from the Venus OS Pi via `signalk-venus-plugin`. Battery BMS and fuel data arrive as UDP broadcast deltas from the ESP32 nodes. AvNav has a **Power** dashboard page. See [[Vessel-Management-System]].
 
-- **Plugin**: `signalk-mqtt-home-assistant` (configured via SK admin → plugins). Min publish interval: 60 s.
-- **Topics published** (bare, NOT under `homeassistant/`):
-  - `navigation.position` — `{\"value\": {\"latitude\": ..., \"longitude\": ...}, ...}`
-  - `navigation.speedOverGround` — `{\"value\": <m/s>, ...}`
-  - `navigation.courseOverGroundTrue` — `{\"value\": <radians>, ...}`
-- **Auth**: SK plugin authenticates to Mosquitto via a dedicated HA user (Mosquitto add-on default = HA users).
-- **HA discovery**: not provided by the plugin despite the name. Discovery configs are published from the refit repo (`scripts/ha_setup/signalk_mqtt_discovery.py`) — these create `sensor.defiant_signal_k_*` and `device_tracker.defiant_signal_k_defiant`. See [[Vessel-Management-System]] for the full integration picture.
+The old `signalk-mqtt-home-assistant` plugin (which published position/SoG/COG to HA's MQTT broker) is disabled.
 
 ### NMEA 2000 (CAN bus via MacArthur HAT)
 
@@ -134,7 +128,7 @@ Summary — full detail on [[Connectivity]]:
 ## Open Items
 
 - Wire B&G screens + radar
-- Connect MPPTs to Cerbo via VE.Direct (see [[Electrical]] — confirmed dead end on cabling, pursuing BLE Instant Readout)
+- ~~Connect MPPTs to Cerbo via VE.Direct~~. Done differently: the MPPTs are wired to a dedicated Venus OS Pi, because BLE Instant Readout was unreliable (see [[Vessel-Management-System]])
 - Autopilot remote
 - B&G fuse block
 - Replace running light mounts (see above)

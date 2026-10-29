@@ -34,7 +34,7 @@ All 3 may be unscrewed if the unit needs to be serviced or any part fails and ne
 
 ## Toilet
 
-The toilet is a freshwater Dometic MasterFlush. It is a ceramic bowl and looks/feels just like a normal house toilet. 
+The toilet is a freshwater Dometic MasterFlush model 7120. It is a ceramic bowl and looks/feels just like a normal house toilet. 
 The macerator and freshwater relays are wired to a standard house circuit, and have an oversize relay that triggers the cycle on the Electroscan when flushed. 
 
 ### Male-Threaded Output 

@@ -4,7 +4,7 @@
 - Fiberglass non-skid decks
 - All portlight seals replaced 2019
 - **Bottom**: 3 coats ablative, applied 2025-09
-- **Prop**: stock fixed 3-blade bronze, **1" shaft**
+- **Prop**: stock fixed 3-blade bronze, **1.25" shaft** (zinc measured 2025-07-10)
 
 ## Deck
 

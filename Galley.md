@@ -25,6 +25,7 @@ after a can of wasp killer I tore the entire stove apart. Everything needed to b
   - Burner caps: pending duplication via Xometry / Fictiv from CAD measurements
 - Sink rebuild pending (see [[Plumbing]])
 - Icebox compressor install (refrigerator conversion) pending
+- Icebox dimensions: insulated floor between refrigerator and cold plate freezer measures 16.25" × 9", widening to 12" at the top where the angle changes.
 - Galley shelf for compressor compartment pending
 - Dual faucets pending: washing w/ mixer + dedicated drinking
 - New sink — possibly one of the spare brand-new sinks from a previous project (fitment ❓), otherwise source one

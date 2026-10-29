@@ -35,7 +35,10 @@ All 3 may be unscrewed if the unit needs to be serviced or any part fails and ne
 ## Toilet
 
 The toilet is a freshwater Dometic MasterFlush model 7120. It is a ceramic bowl and looks/feels just like a normal house toilet. 
-The macerator and freshwater relays are wired to a standard house circuit, and have an oversize relay that triggers the cycle on the Electroscan when flushed. 
+The macerator and freshwater relays are wired to a standard house circuit, and have an oversize relay that triggers the cycle on the Electroscan when flushed.
+
+### Bowl Seal
+The toilet uses a Dometic/Sealand 7000 series (orbit) marine toilet bowl seal kit, part number **385311979**. This is the rubber seal that sits between the toilet bowl and the holding tank flange to prevent leaks and sewer gas smells. 
 
 ### Male-Threaded Output 
 When servicing the Electroscan, the female threaded output port has weakened and somewhat cross-threaded; it is really thin ABS and the and the angle is begging for trouble. As a result it leaked, no matter what I did. I tried teflon tape and pipe dope, different fittings, different tensions - everything had slow drip-leaks of what would be liquid poop once I recommissioned the system... no bueno. My brother said  "that's why we never have female threads on working parts if we can avoid them" - so I decided to give the housing assembly a sex change. I added a threaded schedule 80 PVC close nipple to the toilet, and packed the threads with 3M 5200. If you are not familiar with 3M X200 marine sealants, they are the go-to waterproofing glue for things on boats. 3M 4200, the semi-permanent variant, is what is used almost everywhere and is extremely effective for sealing screw holes in the hull and deck, water-exposed hardware, underwater fittings etc. In this case, I used 3M 5200; 5200 is so permanent that, well... if you were to meet God during your voyage, 5200 will glue him. 

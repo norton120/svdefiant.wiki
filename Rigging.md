@@ -1,3 +1,11 @@
+## Mast measurements & air draft
+
+Measured 2026:
+- **P to sheaves** (top of boom to top of halyard sheave at masthead): the sheaves sit at the top of the mast
+- **Top of boom to waterline**: 100" (8' 4")
+- **Conservative air draft**: 55'
+- **Realistic air draft**: ~51'–52' (including the VHF antenna)
+
 ## Sail plan
 
 Canonical foretriangle and main dimensions:

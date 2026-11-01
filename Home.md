@@ -25,6 +25,7 @@ This also serves as a technical log of sorts, and saves normal people the pain o
 | Fuel | 2 × 45 gal (90 gal) |
 | Cabins / Heads | 2 / 1 |
 | Flag | USA |
+| Air draft | 51'–52' (55' conservative) |
 
 ## Systems
 

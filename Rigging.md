@@ -58,6 +58,7 @@ The mast came down for a full going-over in 2019:
 | Line | Color | Diameter | Length | Status |
 |------|-------|----------|--------|--------|
 | Jib sheets | solid red/green | 1/2" | 64' | new (2026) |
+| Jib halyard | ❓ | ❓ | 106' | ❓ |
 | Staysail sheets | white with red/green tracers | 3/8" (10mm) | ~45' ea (rough) | _beat_. need to be replaced. |
 | Main halyard/sheet | white with red tracer | 1/2" | ? | pretty solid |
 | Downhaul | pink | 1/4" | ? | _very beat_. Must be replaced soon! |

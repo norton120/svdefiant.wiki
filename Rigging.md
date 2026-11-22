@@ -65,6 +65,8 @@ The mast came down for a full going-over in 2019:
 | Jib furling line | white/blue tracer |  | ❓ | trimmed and re-whipped 06/26 |
 | Staysail running rigging | black | 5/16 | 75' | New New England Ropes Sta-set purchased 06/26 |
 
+![lines](/images/lines.jpg)
+
 ### Sheet routing
 
 - **Jib sheets**: existing jib track blocks → aft to Lewmar 43s.

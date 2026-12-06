@@ -34,5 +34,5 @@ Hour meter: **094.4 h**. No earlier reading on this meter is logged; if the next
 When adding new entries:
 - Date at top, bullet points for each service
 - Note oil/coolant/part numbers for future reference
-- Include mileage/hours if applicable (engine hours: TBD)
+- Include hour meter reading if applicable
 - Keep entries concise

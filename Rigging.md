@@ -84,7 +84,7 @@ The mast came down for a full going-over in 2019:
 Defiant's jib is a **high-cut yankee**. This shapes sail handling:
 
 - Slips through the slot easily; can be tacked together with the staysail.
-- Singlehanded standard: **furl jib → tack on staysail alone → unfurl jib on new tack.**
+- With full canvas (light air only, which is uncommon), the usual tack is: **furl jib → tack on staysail alone → unfurl jib on new tack.** In more wind it's typically jib alone or staysail alone; downwind often wing-on-wing.
 
 ## Furlers
 

@@ -95,7 +95,7 @@ Defiant's jib is a **high-cut yankee**. This shapes sail handling:
 
 - **Mack Pack** installed (2026-03). Compatible with the new loose-footed mainsail — bag attaches to the boom and catches the sail regardless of foot attachment.
 - Cheek blocks: pending — go up mast to mount.
-- **Hydraulic boom vang** under the boom (make/model ❓) — per owner 2026-12-21
+- **Hydraulic boom vang** under the boom (make/model ❓), plus a separate block-and-tackle — per owner 2026-12-21. The 3/8" "downhaul" line in the running rigging table is probably the tackle line (unconfirmed).
 
 ## Open items
 

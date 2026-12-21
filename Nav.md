@@ -26,7 +26,8 @@ Current mounts need replacement. See issue #73 for tracking.
 
 ## Autopilot
 
-- **Raymarine p70R** display + **X-10 course computer** (Evolution / SeaTalk NG / NMEA 2000)
+- **Raymarine p70R** display + **SmartPilot X-10 course computer** (SeaTalk NG / NMEA 2000). Not an Evolution system: there is no EV-1/EV-2 sensor core.
+- **Heading sensor:** Raymarine **fluxgate compass** (black dome on square bracket), bulkhead-mounted low in the head, opposite the mast, with a Raymarine "COMPASS AREA" warning label above it. Raymarine designs this unit for below-deck bulkhead mounting, as close as possible to the boat's pitch/roll centre, with the Raymarine logo facing the bow. Keep magnetic items and current-carrying wiring away from it.
 - Autopilot remote: pending (open issue)
 
 ## Compass

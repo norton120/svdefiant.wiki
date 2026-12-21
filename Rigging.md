@@ -51,7 +51,7 @@ The mast came down for a full going-over in 2019:
 - **2 × Lewmar 43**, self-tailing, double-speed → primary jib sheet winches (cockpit aft)
 - **2 × Lewmar 40**, single-speed, no self-tailer → staysail sheet winches (cockpit forward); the "ridge on top" is a fairlead groove, not a tailer
 - Sequence on each side: Lewmar 40 → cleat → Lewmar 43
-- **2 × smaller winches on the cabin top** (make/model ❓) — per owner 2026-12-21
+- **2 × smaller winches on the cabin top** (make/model ❓) + **2 × medium cleats** on the cabin top — per owner 2026-12-21
 - Whisker pole aboard
 
 ## Running rigging

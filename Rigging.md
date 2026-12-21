@@ -102,6 +102,7 @@ Defiant's jib is a **high-cut yankee**. This shapes sail handling:
 - Run-back clutches and rollers (main + reef)
 - Replace davit cord with steel cable
 - Install cabin-top turning blocks for staysail sheets
+- **Refit plan (2026-12-21):** all lines to the cabin top. Four self-tailing 43-size winches on the cabin top (the existing Lewmar 43s moved up, plus two more), with clutch banks in front. Remove the Lewmar 40s, the small cabin-top winches and the cabin-top cleats. Lead jib sheets via turning blocks and fairleads; lead furling lines and halyards through clutches. Close off the cockpit/cabin sides.
 
 ## Parts list
 

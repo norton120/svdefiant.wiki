@@ -32,8 +32,9 @@ The current plan (in planning, not yet executed):
 
 ## Snubber / Bridle
 
-- Homemade bridle: a single line looped back between the bow cleats, then clipped to the chain.
-- Line size / length ❓
+- Chain is made off by wrapping it around a bow cleat.
+- Snubber: **1/2" line** run between the two bow cleats and clipped to a chain link.
+- Line length ❓
 
 ## Storage
 

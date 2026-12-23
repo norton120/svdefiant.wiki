@@ -20,15 +20,9 @@
 - Chain length ❓ — verify on next inspection
 - Chain grade ❓ — verify on next inspection
 
-## Windlass (planning)
+## Windlass
 
-Defiant did not come with a windlass from factory — there is no template.
-
-The current plan (in planning, not yet executed):
-
-- Looking for a **rare Moritz manual windlass** (out of production). Sources: Boaters' Resale Shop of Texas, Sailorman, Cruisers Forum classifieds, Sam L. Morse forum, Bayfield owners FB group. ~$600–1,200 typical.
-- If Moritz can't be sourced, a **manual Lofrans (Tigres / Cayman class)** is appropriate for the 75 lb anchor.
-- Anchor drop button at bow — pending install
+- None — chain is hauled by hand.
 
 ## Snubber / Bridle
 

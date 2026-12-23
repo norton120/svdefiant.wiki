@@ -27,8 +27,8 @@
 ## Snubber / Bridle
 
 - Chain is made off by wrapping it around a bow cleat.
-- Snubber: **1/2" line** run between the two bow cleats and clipped to a chain link.
-- Line length ❓
+- Snubber: **1/2" Sta-Set** (polyester double braid, spare line) run between the two bow cleats and clipped to a chain link with a **Dyneema soft shackle**.
+- Usually deployed a few feet past the roller, with the chain loop left hanging slack.
 
 ## Storage
 

@@ -28,7 +28,6 @@ The current plan (in planning, not yet executed):
 
 - Looking for a **rare Moritz manual windlass** (out of production). Sources: Boaters' Resale Shop of Texas, Sailorman, Cruisers Forum classifieds, Sam L. Morse forum, Bayfield owners FB group. ~$600–1,200 typical.
 - If Moritz can't be sourced, a **manual Lofrans (Tigres / Cayman class)** is appropriate for the 75 lb anchor.
-- **Mounting geometry**: bowsprit is over open water (locker doesn't extend under bowsprit). Realistic approach is a locker-lid mount: split lid: half permanently bolted + reinforced for the windlass, half hinged for access; chain drops straight down through the gypsy into the locker.
 - Anchor drop button at bow — pending install
 
 ## Snubber / Bridle

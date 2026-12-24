@@ -60,7 +60,12 @@
 - 120V AC from the inverter (3 kW max burst).
 - **The element is a swappable part.** The tank uses a standard element port.
 - The port, relay, wiring, cutoff and connector are sized for **2.4 kW (20 A)**, which is V1's Eemax SPEX2412 rating.
-- **Starting element:** about 1200–1500 W, ultra-low watt density. Lower watt density also means less scale.
+- **Starting element:** BrewHardware **ELEMENT1650_TC**. Specs:
+  - 1650 W at 120 V (13.75 A), ultra-low watt density. Lower watt density also means less scale.
+  - About 9" long, welded to a **1.5" tri-clamp flange**, with integrated NEMA L6-30P blades.
+  - **304 stainless.** That's acceptable for the element; the rest of the tank is 316.
+  - About $65.
+  - Upgrade path: a 2100 W / 120 V version on the same 1.5" tri-clamp port (ELEMENT2100_TC).
 - Why: the energy per shower is the same at any wattage. Wattage only sets warm-up time and how fast the tank recovers after a burst.
   - Recovery from a 2 s burst takes about 9 s at 2400 W and about 17 s at 1200 W.
   - 2.4 kW needs a 25 A circuit (125% continuous rating for water heaters) and draws about 210 A from the 12 V bank through the inverter. 1200 W runs on a standard 15 A circuit.

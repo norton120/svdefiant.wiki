@@ -53,7 +53,13 @@
     - Recovery from a 2 s burst takes about 9 s at 2400 W and about 17 s at 1200 W.
     - 2.4 kW needs a 25 A circuit (125% continuous rating for water heaters) and draws about 210 A from the 12 V bank through the inverter. 1200 W runs on a standard 15 A circuit.
   - If shower recovery is too slow, swap in a larger element. Nothing else changes.
-- **Tank:** 2 L, **stratified**. Cold makeup water enters at the bottom through a dip tube, and hot water is drawn from the top, so bursts pull from the hottest water.
+- **Tank:** 2 L, **vertical, stratified**.
+  - **Cold inlet in the bottom cap** with a simple baffle, so incoming water spreads out instead of jetting up into the hot layer. There is no dip tube.
+  - **Hot outlet at the top of the tank, threaded straight into the solenoid.** The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
+  - The top outlet also purges any trapped air on the first bursts.
+- **No check valve on the supply.** The open supply line is the tank's expansion path, back to the house accumulator. A check valve would trap that expansion and make the T&P valve weep on every heat-up.
+  - Because the supply enters from below, heat can't rise out into the supply line, so no heat trap is needed.
+  - Shower backflow is handled by the hand-shower hose's built-in check valve, not by a part on the tank.
 - **Low-voltage power:** the tank unit has one 120V → 12V supply that powers the solenoid and the control box.
 - **Connectors:**
   - Control: +12V, GND, relay drive, temp sense.

@@ -99,9 +99,12 @@
   - Why 3" and not 4": the ~9" element stands up from the bottom cap and fills the lower half of a 3" tank, leaving water above it for the hot layer. In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
 - **Element:** concentric in the bottom cap, through a welded 1.5" tri-clamp ferrule.
 - **Cold inlet:** a 1/2" NPT side port welded to the spool about 1.75" above the bottom cap. A 1/2" port doesn't fit in the 3" bottom cap beside the 1.5" element port. There is no dip tube.
-- **Hot outlet:** a 1/2" NPT coupling welded at the centre of the top cap, threaded straight into the solenoid.
+- **Height rule: nothing sticks out of the top except what has to.** Every component except the element mounts on the side of the tube, because these units go into spaces with limited height.
+- **Hot outlet:** a 1/2" NPT half-coupling welded to the **side of the spool just below the top ferrule**. The solenoid threads on horizontally, beside the tank.
+  - Its coil points sideways, not up, if U.S. Solid's mounting rules allow. This still needs to be verified.
   - The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
-  - The top outlet purges any trapped air on the first bursts.
+  - The outlet draws from the top of the tank, so it still pulls the hottest water. A small air pocket (tens of mL at most) can collect above the port. It is harmless, and any extra air simply comes out with the first burst.
+- **Top cap:** a plain 3" cap with no welding. The only thing on it is the cutoff.
 - **Temp sensor:** a single sensor **just above the element tip**, in a side-port thermowell about 8.5" up from the bottom cap.
   - Cold makeup water stays at the bottom and pushes the column up, so the sensor usually sees it about one burst later. Reheating starts around the second burst.
   - Shower: about 1 L of hot water sits above the sensor, so the outlet stays hot.

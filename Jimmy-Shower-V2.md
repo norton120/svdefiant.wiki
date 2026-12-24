@@ -120,8 +120,8 @@
   - Its coil stands up: U.S. Solid says to install it with the coil facing vertically upward.
   - The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
   - The outlet draws from the top of the tank, so it still pulls the hottest water. A small air pocket (tens of mL at most) can collect above the port. It is harmless, and any extra air simply comes out with the first burst.
-- **Top cap:** a plain 3" cap with no welding. The only thing on it is the cutoff.
-- **Temp sensor:** a single sensor **just above the element tip**, in a side-port thermowell about 8.5" up from the bottom cap.
+- **Top cap (shower):** a plain 3" cap. The only thing on it is the cutoff.
+- **Temp sensor:** a single sensor **just above the element tip**, in a thermowell in the middle port spool, about 8.6" up from the bottom cap (0.75" above the element tip).
   - Cold makeup water stays at the bottom and pushes the column up, so the sensor usually sees it about one burst later. Reheating starts around the second burst.
   - Shower: about 1 L of hot water sits above the sensor, so the outlet stays hot.
   - Sink: about 0.3 L of hot water is still left when reheating starts. That's tight, but enough for 3 s bursts.

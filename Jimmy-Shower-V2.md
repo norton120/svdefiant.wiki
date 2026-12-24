@@ -72,7 +72,7 @@
 - The relay, wiring, cutoff and connectors are sized for the 13.75 A element.
 - Why this wattage:
   - The energy per shower is the same at any wattage. Wattage only sets warm-up time and how fast the tank recovers after a burst.
-  - 1650 W runs on a standard 15 A circuit.
+  - 1650 W (13.75 A) needs a 20 A circuit under the 125% continuous-load rule for water heaters.
   - The V1 Eemax was 2.4 kW: 20 A, needing a 25 A circuit and drawing about 210 A from the 12 V bank through the inverter.
 
 ### Tank and plumbing

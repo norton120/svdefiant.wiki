@@ -66,7 +66,7 @@
   - The one exception is the tank's pressure boundary, which has to hold up to the T&P set point.
 - **No check valve on the supply.** The open supply line is the tank's expansion path, back to the house accumulator. A check valve would trap that expansion and make the T&P valve weep on every heat-up.
   - Because the supply enters from below, heat can't rise out into the supply line, so no heat trap is needed.
-  - Shower backflow is handled by the hand-shower hose's built-in check valve, not by a part on the tank.
+- **Outlets:** fixed spigots and a fixed rain shower head, with no hoses.
 - **Low-voltage power:** the tank unit has one 120V → 12V supply that powers the solenoid and the control box.
 - **Connectors:**
   - Control: +12V, GND, relay drive, temp sense.

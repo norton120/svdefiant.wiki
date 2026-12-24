@@ -41,14 +41,14 @@
 4. 3D layout of the tank unit and control box (build123d → STEP), checked against datasheet dimensions
 5. Bill of materials with verified part numbers and ratings
 
-## Open decisions
+## Design decisions
 
-*To be resolved before parts are selected.*
-
-- Where the thermostat logic lives (control box or tank unit), and whether the tank unit has an independent hardware high-limit cutoff
-- Relief valve type: pressure only, or temperature and pressure
-- Element voltage and maximum wattage
-- How many units, and where (shower, head sink, galley sink)
-- Sink plumbing: whether the tank output is the only water at the sink, or the existing faucet stays
-- Target hot-water volume per use, which sets the tank size
-- System min and max setpoint temperatures
+- **The tank unit is dumb.** It has a temperature sensor, the element relay and power, and nothing else. **All logic lives in the control box**, so there is only one microcontroller.
+- **Relief valve:** a dumb, thread-in **temperature-and-pressure (T&P)** valve.
+- **Power:** 120V AC from the inverter (3 kW max burst). Element draw should be **1200 W or less** so it can run anywhere, and lower is better even if warm-up takes longer. That is half the V1 Eemax SPEX2412, which is rated 2.4 kW / 20 A at 120 V.
+- **Tank volume:** 1–2 L.
+- **On/off:**
+  - The whole system is switched at the **breaker**.
+  - The control box's **heat on/off** button turns only the element on and off.
+  - The foot trigger still releases water with the heat off.
+- **Scope:** tank unit and control box design. The number of installed units doesn't affect that design.

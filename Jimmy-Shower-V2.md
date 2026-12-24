@@ -100,22 +100,17 @@
   - **Shower, bottom to top:** cap reducer + element | port spool (cold inlet) | 4" | port spool (sensor) | 6" | port spool (hot outlet) | plain cap with the cutoff. The tank is 18.5" long (2.87" ID, about 1.96 L), with 6 clamp joints. The unit is about **27.6" tall** including the element plug.
   - **Sink: about 11.6" of tank, mounted HORIZONTALLY** (about 1.23 L). Under-sink height is the constraint, so the tank lies along the wall and the element's end stack (ferrule, element base, twist-lock plug, about 6.4") adds length instead of height. Target overall height is about 4–5", and length about 20".
     - **The tank is mixed, not stratified.** A flat 3" tube has only 2.87" of height to layer in, and the element mixes it. Each burst pulls the outlet temperature down gradually. A 3 s burst drops it about 10 °F at 1 GPM and about 20 °F at 2 GPM (60 °F supply, 125 °F setpoint), then the tank recovers. That is similar to V1's ~10 °F per burst.
-    - **Element offset low:** the welder places the 1.5" ferrule off-centre toward the bottom of the cap, up to about 0.68". That way the element heats the cold makeup water lying along the bottom.
-    - **As drawn (rev C): 19.98" L × 4.41" H × 8.53" D.** The element end is on the right as seen from the room. A left-hand install needs a mirrored spool.
-    - **Element offset 0.55" low.** The fillet toe clearance to the 3" clamp lip sets the limit, not the 0.685" geometric maximum.
-    - **Ports:** all three are couplings on the front face of the tube, pointing into the room. A straight-down inlet or straight-up outlet would add about 2" of height each. Distances are from the element-end ferrule face:
-
-      | Port | Distance | Height |
-      |---|---|---|
-      | Cold inlet | 1.69" | 0.75" below the axis |
-      | Sensor | 5.50" | 0.55" below, at element height |
-      | Hot outlet | 10.75" | 0.75" above |
-
-      - The solenoid lies in front of the tube with its coil up, fed through two street elbows.
-      - Trade-off: air can collect along the crown above the outlet bore, up to about 98 mL. Extra air sputters out with bursts.
-    - **Cutoff:** on the far cap, 0.75" above centre, kept below the air layer so it stays wetted.
+    - **Stack, element end first:**
+      - eccentric cap reducer, port DOWN, holding the element (offset about 0.6" low, so the element heats the cold makeup water along the bottom);
+      - port spool: cold inlet, 30° below horizontal, toward the room;
+      - port spool: sensor, horizontal, toward the room;
+      - plain 6";
+      - the same eccentric cap, port UP: this is the **hot outlet**.
+    - **Outlet train:** 1.5" TC × 1/2" FNPT adapter → street elbow down → street elbow toward the room → close nipple → solenoid, with its coil up.
+    - **Why the outlet is in the far cap:** a bought port points at the tube centre. Facing the room it would sit at mid-height, with about a third of the tank above it filling with air. Facing up, it would add about 2" of height. The high eccentric port traps only about 25 mL of air.
+    - **As drawn (rev D): 24.0" L × 4.56" H** (27.1" L including the element cord loop), with 4 clamp joints. The outlet train adds about 4" of length over rev C. The element end is on the right as seen from the room.
+    - **Cutoff:** on the element-end cap, 0.75" above centre (above the low element port), below the air layer so it stays wetted.
     - **Electronics box:** the same Hammond 1554J2GY, hung lid-down in front of the element end.
-    - Same parts as the shower unit except the spool. The welds differ: an offset ferrule, and different coupling positions.
   - **The shower unit stays vertical.** There is plenty of height there.
   - Why 3" and not 4": the ~9" element stands up from the bottom cap and fills the lower half of a 3" tank, leaving water above it for the hot layer. In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
 - **Element:** concentric in the bottom cap, through a welded 1.5" tri-clamp ferrule.

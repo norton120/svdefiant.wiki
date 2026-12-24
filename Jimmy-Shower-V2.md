@@ -93,9 +93,16 @@
 
 - **Tank:** vertical, stratified.
   - **Shower: 3" 316 tri-clamp spool, 18" long** (2.87" ID, about 1.9 L). The unit is about 22–24" tall including the solenoid and element wiring.
-  - **Sink: 3" × 12" spool** (about 1.27 L, unit about 16–18" tall). Everything else is the same hardware.
-    - It holds about 0.3 L of top-temperature water above the element, which is about 5 s at 1 GPM.
-    - Typical bursts are 3 s max and the tank recovers between them, so this is plenty.
+  - **Sink: 3" × 12" spool, mounted HORIZONTALLY** (about 1.27 L). Under-sink height is the constraint, so the tank lies along the wall and the element's end stack (ferrule, element base, twist-lock plug, about 6.4") adds length instead of height. Target overall height is about 4–5", and length about 20".
+    - **The tank is mixed, not stratified.** A flat 3" tube has only 2.87" of height to layer in, and the element mixes it. Each burst pulls the outlet temperature down gradually. A 3 s burst drops it about 10 °F at 1 GPM and about 20 °F at 2 GPM (60 °F supply, 125 °F setpoint), then the tank recovers. That is similar to V1's ~10 °F per burst.
+    - **Element offset low:** the welder places the 1.5" ferrule off-centre toward the bottom of the cap, up to about 0.68". That way the element heats the cold makeup water lying along the bottom.
+    - **Ports:**
+      - cold inlet at the bottom (6 o'clock), at the element end, so incoming water flows across the element
+      - hot outlet at the top (12 o'clock), at the far end, which is also the high point, so air leaves with the water
+      - sensor at element level
+      - cutoff on the upper part of the far end cap's flat face
+    - Same parts as the shower unit except the spool. The welds differ: an offset ferrule, and different coupling positions.
+  - **The shower unit stays vertical.** There is plenty of height there.
   - Why 3" and not 4": the ~9" element stands up from the bottom cap and fills the lower half of a 3" tank, leaving water above it for the hot layer. In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
 - **Element:** concentric in the bottom cap, through a welded 1.5" tri-clamp ferrule.
 - **Cold inlet:** a 1/2" NPT side port welded to the spool about 1.75" above the bottom cap. A 1/2" port doesn't fit in the 3" bottom cap beside the 1.5" element port. There is no dip tube.

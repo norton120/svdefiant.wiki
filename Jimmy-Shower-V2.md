@@ -104,8 +104,8 @@
 ### Safety: over-temperature cutoff (no relief valve)
 
 - **A manual-reset 160 °F snap-disc cutoff replaces the T&P valve.** There is no relief valve. The house supply backfeed takes care of expansion pressure, so the hazard to prevent is overheating, and the cutoff stops that well before steam or high pressure can form.
-- **Part:** Senasys 432 series, a 1/2" disc, stocked at 160 °F, **rated 15 A**. That covers the 13.75 A element.
-- **160 °F, not 150 °F:** these discs are only accurate to about ±11 °F. A 150 °F part could trip as low as about 139 °F, too close to the 125 °F setpoint and the hotter top layer. A 160 °F part trips between about 149 and 171 °F.
+- **Part:** Senasys **432-301A15-617**, a 1/2" disc, manual reset, opens at 160 °F ±8 °F (152–168 °F). It is **rated 15 A** at 120 VAC, which covers the 13.75 A element. In stock, $16.79.
+- **160 °F, not 150 °F:** a 150 °F part would trip too close to the 125 °F setpoint and the hotter top layer.
 - **Wired in series with the element's 120 V feed**, independent of the relay. It opens even if the relay welds shut (the most likely runaway failure) or the control box fails with the heat commanded on.
 - **Manual reset**, so a tripped unit stays off until someone looks at it. An auto-reset cutoff with a welded relay would hold the tank at the trip temperature, which scalds, with no sign of the failure.
 - **Mounted on the outer face of the top cap.**

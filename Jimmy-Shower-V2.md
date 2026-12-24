@@ -124,8 +124,8 @@
   - Shower: about 1 L of hot water sits above the sensor, so the outlet stays hot.
   - Sink: about 0.3 L of hot water is still left when reheating starts. That's tight, but enough for 3 s bursts.
   - This assumes the water moves up as one column. Real mixing makes the sensor react somewhat sooner.
-- **Material: 304 or 316.** 304 is accepted for the tank parts, the same as the element (2026-12-24). Several stock parts (port spools, cap reducers) are only made in 304.
-- **No welding.** The only shop work is two #6-32 blind-tapped holes per unit for the cutoff bracket.
+- **Material: 304 or 316.** 304 is accepted for the tank parts, the same as the element (2026-12-24). Several stock parts (cap reducers) are only made in 304. The spools are 316 and the couplings CF8M (cast 316).
+- **Shop work:** welding the couplings (3 on the shower spool, 2 on the sink spool, sheets W1 and W3) and two #6-32 blind-tapped holes per unit for the cutoff bracket (sheets W2 and W4).
 - **No check valve on the supply.** The open supply line is the tank's expansion path, back to the house accumulator. Expansion is about 1.2% from 60 to 125 °F, roughly 24 mL for 2 L. The accumulator is a SEAFLO rated 125 psi max (see [[Plumbing]]).
   - Because the supply enters from below, heat can't rise out into the supply line, so no heat trap is needed.
 - **Outlets:** fixed spigots and a fixed rain shower head, with no hoses.

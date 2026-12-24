@@ -57,6 +57,13 @@
   - **Cold inlet in the bottom cap** with a simple baffle, so incoming water spreads out instead of jetting up into the hot layer. There is no dip tube.
   - **Hot outlet at the top of the tank, threaded straight into the solenoid.** The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
   - The top outlet also purges any trapped air on the first bursts.
+  - **T&P valve probe in the top 6"** of the tank. It goes in the side wall if the top cap doesn't have room next to the outlet.
+  - **Temp sensor:** a single sensor in the **lower third, just above the element**.
+    - It sees cold makeup water right away, so reheating starts as soon as a burst ends.
+    - After a burst the display reads a little below the outlet temperature, which is the safe direction to be wrong.
+- **Component rating philosophy:** parts are rated for **normal operation** (water up to 125 °F, 45 psi).
+  - A T&P discharge counts as a destroyed unit that gets replaced, so parts are not sized to survive it.
+  - The one exception is the tank's pressure boundary, which has to hold up to the T&P set point.
 - **No check valve on the supply.** The open supply line is the tank's expansion path, back to the house accumulator. A check valve would trap that expansion and make the T&P valve weep on every heat-up.
   - Because the supply enters from below, heat can't rise out into the supply line, so no heat trap is needed.
   - Shower backflow is handled by the hand-shower hose's built-in check valve, not by a part on the tank.

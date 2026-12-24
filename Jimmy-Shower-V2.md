@@ -113,8 +113,8 @@
 - **All tri-clamp hardware is 316**, including the 1.5" element clamp.
 - **Welding per unit:**
   - bore the bottom cap and weld in the 1.5" ferrule
-  - weld a 1/2" coupling into the top cap
-  - weld two 1/2" couplings onto the spool
+  - weld three 1/2" couplings onto the spool: cold inlet, sensor and hot outlet
+  - no welding on the top cap
 - **No check valve on the supply.** The open supply line is the tank's expansion path, back to the house accumulator. Expansion is about 1.2% from 60 to 125 °F, roughly 24 mL for 2 L. The accumulator is a SEAFLO rated 125 psi max (see [[Plumbing]]).
   - Because the supply enters from below, heat can't rise out into the supply line, so no heat trap is needed.
 - **Outlets:** fixed spigots and a fixed rain shower head, with no hoses.

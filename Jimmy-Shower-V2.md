@@ -9,7 +9,8 @@
 
 - **Fewer parts and no moving parts.** Use one tank with the heating element inside it, like an electric water heater or homebrew kettle element. This replaces V1's recirculating pump and the harvested Eemax tankless unit.
   - It removes the transfer lines, the pump (which can foul), the leak-prone fittings, the inline check valve and the whole recirculation scheme.
-- **Serviceable.** Build the tank from **316 stainless tri-clamp** components so it can be taken apart for cleaning and descaling. This replaces V1's sealed aluminum coolant tank.
+- **Serviceable.** Build the tank from **stainless tri-clamp** components so it can be taken apart for cleaning and descaling. This replaces V1's sealed aluminum coolant tank.
+- **No welding.** Every tank part is bought ready-made and clamped together (rev D, 2026-12-24). The only shop work is two tapped holes for the cutoff.
 - **Smaller footprint.** Without the pump, the transformers and the check valves, the unit should be much more compact than V1.
 - **Overheat safety.** V1 has no hardware protection. V2 has a hardware over-temperature cutoff (see Design decisions).
 - **Controls decoupled from the tank.** The tank unit has a single Deutsch connector to the control box (pinout under Design decisions). Triggers wire to the control box, not the tank.

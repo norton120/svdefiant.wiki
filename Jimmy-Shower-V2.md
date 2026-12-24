@@ -84,7 +84,8 @@
   - **Cold inlet in the bottom cap** with a simple baffle, so incoming water spreads out instead of jetting up into the hot layer. There is no dip tube.
   - **Hot outlet at the top of the tank, threaded straight into the solenoid.** The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
   - The top outlet also purges any trapped air on the first bursts.
-  - **Temp sensor:** a single sensor in the **lower third, just above the element**.
+  - **Temp sensor:** a single sensor **just above the element tip**, in a side-port thermowell about 8.5" up from the bottom cap.
+  - **All tri-clamp hardware is 316**, including the 1.5" element clamp.
     - It sees cold makeup water right away, so reheating starts as soon as a burst ends.
     - After a burst the display reads a little below the outlet temperature, which is the safe direction to be wrong.
 - **No check valve on the supply.** The open supply line is the tank's expansion path, back to the house accumulator. Expansion is about 1.2% from 60 to 125 °F, roughly 24 mL for 2 L. The accumulator is a SEAFLO rated 125 psi max (see [[Plumbing]]).

@@ -28,8 +28,9 @@
 
 ### Triggers
 
-- **Sinks:** a large momentary foot button made to be stepped on, mounted in the kick plate below the sink.
-- **Shower:** reuse the existing **non-latching air switch** (see [[Jimmy-Shower]]), with the air line run back to the new tank unit. This keeps all wiring away from the tub and shower.
+- **All triggers are signal-level inputs to the control box** (3.3 V GPIO, a few mA). No trigger carries solenoid current.
+- **Sinks:** a large momentary foot button made to be stepped on, mounted in the kick plate below the sink, wired to the control box.
+- **Shower:** reuse the existing **non-latching air button** (see [[Jimmy-Shower]]). The button, air line and air switch are a **stand-alone unit installed under the tub floor**, and only the signal wires run to the shower's control box. That keeps all wiring away from the tub and shower.
 
 ## Deliverables
 

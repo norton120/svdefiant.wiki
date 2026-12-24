@@ -93,12 +93,12 @@
 ### Tank and plumbing
 
 - **Tank:** vertical, stratified.
-  - **Built from bought parts (rev D).** Each joint is a 3" clamp and gasket:
-    - **Port spool:** a 70 mm 3" spool section with a 1/2" FNPT port welded on at the factory (Oakstills, 304). Its port points at the tube centre and can be turned to any angle before clamping.
-    - **Plain spool:** a 3" spool section with no ports.
+  - **Built from stock parts (rev E).** Each tank is:
+    - **Spool:** one stock 3" tri-clamp tube (Glacier SP-R300, 316), with radial 1/2" FNPT half couplings welded on. A half coupling is a short threaded socket welded to the tube wall; "radial" means it points at the tube centre.
     - **Cap reducer:** a 3" cap with a built-in 1.5" tri-clamp port for the element. It is concentric on the shower, and eccentric (port off-centre) on the sink.
-  - **Shower, bottom to top:** cap reducer + element | port spool (cold inlet) | 4" | port spool (sensor) | 6" | port spool (hot outlet) | plain cap with the cutoff. The tank is 18.5" long (2.87" ID, about 1.96 L), with 6 clamp joints. The unit is about **27.6" tall** including the element plug.
-  - **Sink: about 11.6" of tank, mounted HORIZONTALLY** (about 1.23 L). Under-sink height is the constraint, so the tank lies along the wall and the element's end stack (ferrule, element base, twist-lock plug, about 6.4") adds length instead of height. Target overall height is about 4–5", and length about 20".
+    - A 3" clamp and gasket at each end (2 joints).
+  - **Shower, bottom to top:** cap reducer + element | 18" spool with 3 couplings (cold inlet 1.69", sensor 8.19", hot outlet 16.75" from the bottom face) | plain cap with the cutoff. About 1.9 L (2.87" ID). The unit is **27.2" tall** including the element plug.
+  - **Sink: 12" spool, mounted HORIZONTALLY** (about 1.27 L), 2 couplings. Under-sink height is the constraint, so the tank lies along the wall and the element's end stack (ferrule, element base, twist-lock plug, about 6.4") adds length instead of height. Target overall height is about 4–5", and length about 20".
     - **The tank is mixed, not stratified.** A flat 3" tube has only 2.87" of height to layer in, and the element mixes it. Each burst pulls the outlet temperature down gradually. A 3 s burst drops it about 10 °F at 1 GPM and about 20 °F at 2 GPM (60 °F supply, 125 °F setpoint), then the tank recovers. That is similar to V1's ~10 °F per burst.
     - **Stack, element end first:**
       - eccentric cap reducer, port DOWN, holding the element (offset about 0.6" low, so the element heats the cold makeup water along the bottom);

@@ -116,8 +116,8 @@
 - **Element:** clamped to the 1.5" port of the stock cap reducer (concentric on the shower).
 - **Cold inlet:** the first port spool, its port about 1.7" above the bottom cap. A 1/2" port doesn't fit in the 3" bottom cap beside the 1.5" element port. There is no dip tube.
 - **Height rule: nothing sticks out of the top except what has to.** Every component except the element mounts on the side of the tube, because these units go into spaces with limited height.
-- **Hot outlet:** a 1/2" NPT half-coupling welded to the **side of the spool just below the top ferrule**. The solenoid threads on horizontally, beside the tank.
-  - Its coil points sideways, not up, if U.S. Solid's mounting rules allow. This still needs to be verified.
+- **Hot outlet (shower):** the top port spool, its port **1.38" below the top face**. The solenoid threads on horizontally, beside the tank.
+  - Its coil stands up: U.S. Solid says to install it with the coil facing vertically upward.
   - The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
   - The outlet draws from the top of the tank, so it still pulls the hottest water. A small air pocket (tens of mL at most) can collect above the port. It is harmless, and any extra air simply comes out with the first burst.
 - **Top cap:** a plain 3" cap with no welding. The only thing on it is the cutoff.

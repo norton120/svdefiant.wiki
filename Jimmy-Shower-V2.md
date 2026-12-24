@@ -110,6 +110,24 @@
 - **Manual reset**, so a tripped unit stays off until someone looks at it. An auto-reset cutoff with a welded relay would hold the tank at the trip temperature, which scalds, with no sign of the failure.
 - **Mounted on the outer face of the top cap.**
 
+### Packaging, mounting and power feed
+
+- **Electronics enclosure clamped to the tank.** It holds the relay, the 12 V supply, the element cord connector, both Deutsch connectors and (on the shower unit) the air switch.
+  - It stands off from the tube so the electronics don't sit against the 125 °F wall.
+  - It is out of the drip path below the bottom cap.
+- **Mounting:** two clamps around the 3" tube, screwed to a bulkhead or cabinet wall.
+- **Power feed:** a 3-prong cord to a **dedicated wall outlet**.
+  - The outlet should be on a **20 A circuit**. The element draws 13.75 A, and a water heater counts as a continuous load (125% rule), so it needs about 17.5 A of circuit capacity. A 15 A circuit is not enough.
+  - The cord should be 14 AWG minimum.
+  - The outlet should be GFCI-protected, as BrewHardware requires for this element.
+- **Insulation:** the whole tank gets wrapped in closed-cell foam once the prototype is proven.
+  - The model reserves about 1/2" around the tube.
+  - The cutoff's manual-reset button and the sensor port must stay reachable through the foam.
+
+### Bill of materials
+
+Draft, 2026-12-24: [`cad/jimmy-shower-v2/bom.md`](https://github.com/norton120/svdefiant/blob/jimmy-shower-v2-cad/cad/jimmy-shower-v2/bom.md). About **$551 per shower unit** and **$501 per sink unit**, including the control box. Welding, wire, fasteners and the sink foot switch are not priced yet.
+
 ### Component ratings
 
 - **Parts are rated for normal operation:** water up to 125 °F, house pressure (pump cut-off about 45 psi, assumed), with ordinary margin.

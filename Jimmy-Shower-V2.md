@@ -1,7 +1,7 @@
 *Design plans for V2 of the [[Jimmy-Shower]] water heater: a single-tank, in-tank-element unit used for both the shower and the sinks.*
 
 > [!NOTE]
-> Status: **core design decisions captured; bill of materials in progress** (2026-12-24). CAD files will live in the svdefiant.com repo under `cad/jimmy-shower-v2/`.
+> Status: **rev C drawings and weld sheets done** (2026-12-24), on branch `jimmy-shower-v2-cad` (PR #143): `cad/jimmy-shower-v2/` holds the models, schematics, BOM and `weld/jimmy_shower_v2_weld_drawings.pdf`. CAD files will live in the svdefiant.com repo under `cad/jimmy-shower-v2/`.
 
 ## Goals
 

@@ -1,0 +1,54 @@
+*Design plans for V2 of the [[Jimmy-Shower]] water heater: a single-tank, in-tank-element unit used for both the shower and the sinks.*
+
+> [!NOTE]
+> Status: **requirements captured, design not started** (2026-12-24). CAD files will live in the svdefiant.com repo under `cad/jimmy-shower-v2/`.
+
+## Goals
+
+### Tank unit (core hardware)
+
+- **Fewer parts and no moving parts.** Use one tank with the heating element inside it, like an electric water heater or homebrew kettle element. This replaces V1's recirculating pump and the harvested Eemax tankless unit.
+  - It removes the transfer lines, the pump (which can foul), the leak-prone fittings, the inline check valve and the whole recirculation scheme.
+- **Serviceable.** Build the tank from **316 stainless tri-clamp** components so it can be taken apart for cleaning and descaling. This replaces V1's sealed aluminum coolant tank.
+- **Smaller footprint.** Without the pump, the transformers and the check valves, the unit should be much more compact than V1.
+- **Pressure relief valve** for safety. V1 doesn't have one.
+- **Controls decoupled from the tank.** The tank unit has **two automotive or Deutsch connectors**:
+  1. Control connector: heat on/off, temperature setting, temperature sense.
+  2. Trigger connector: solenoid trigger.
+  - Different control boxes and triggers can then use the same core hardware, installed in different ways.
+
+### Control box #1: sinks
+
+- Fits in a **single-gang outlet box**.
+- LCD or LED display, plus buttons for heat on/off and max temp up/down.
+- Display behavior:
+  - It always shows the **current water temperature**, except for a few seconds after an up or down press.
+  - The **first** press of either button switches the display to the **max temp setting, flashing**.
+  - After that, each press raises (up) or lowers (down) the max temp by **1° per press**, stopping at the system min or max.
+  - After a few seconds with no presses, the display goes back to current water temperature.
+- **Water resistance:** the same as a normal household switch. The box is mounted above and away from the sink.
+
+### Triggers
+
+- **Sinks:** a large momentary foot button made to be stepped on, mounted in the kick plate below the sink.
+- **Shower:** reuse the existing **non-latching air switch** (see [[Jimmy-Shower]]), with the air line run back to the new tank unit. This keeps all wiring away from the tub and shower.
+
+## Deliverables
+
+1. Requirements (this page)
+2. Sizing calculations: element wattage against the electrical budget, tank volume against burst temperature drop and reheat time, and pressure and temperature ratings
+3. Plumbing and wiring schematics, including the connector pinouts
+4. 3D layout of the tank unit and control box (build123d → STEP), checked against datasheet dimensions
+5. Bill of materials with verified part numbers and ratings
+
+## Open decisions
+
+*To be resolved before parts are selected.*
+
+- Where the thermostat logic lives (control box or tank unit), and whether the tank unit has an independent hardware high-limit cutoff
+- Relief valve type: pressure only, or temperature and pressure
+- Element voltage and maximum wattage
+- How many units, and where (shower, head sink, galley sink)
+- Sink plumbing: whether the tank output is the only water at the sink, or the existing faucet stays
+- Target hot-water volume per use, which sets the tank size
+- System min and max setpoint temperatures

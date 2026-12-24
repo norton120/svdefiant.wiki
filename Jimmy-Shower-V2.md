@@ -127,7 +127,10 @@
 - **160 °F, not 150 °F:** a 150 °F part would trip too close to the 125 °F setpoint and the hotter top layer.
 - **Wired in series with the element's 120 V feed**, independent of the relay. It opens even if the relay welds shut (the most likely runaway failure) or the control box fails with the heat commanded on.
 - **Manual reset**, so a tripped unit stays off until someone looks at it. An auto-reset cutoff with a welded relay would hold the tank at the trip temperature, which scalds, with no sign of the failure.
-- **Mounted on the outer face of the top cap.**
+- **Mounted at the centre of the top cap's outer face.**
+  - The snap disc needs a flat surface for good thermal contact, and the cap is the only flat face.
+  - It is low-profile, under 1" including the terminals.
+  - With the outlet moved to the side, it no longer has to share the cap or have its bracket trimmed.
 
 ### Packaging, mounting and power feed
 

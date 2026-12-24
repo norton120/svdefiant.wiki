@@ -68,7 +68,9 @@
   - It needs only the one sense pin plus GND.
   - An open sensor reads at the ADC rail and a shorted one reads at ground, so faults are easy to detect.
 - **Firmware fault handling:** the heat turns off if the temp sensor reads open, shorted or out of range.
-- **Idle shutoff:** once the tank has reached the setpoint, the heat turns off if the trigger hasn't been used for **10 minutes**. The heat button turns it back on.
+- **Idle shutoff:** once the tank has reached the setpoint, the heat turns off if the trigger hasn't been pressed for **10 minutes**. Every press restarts the timer, and the heat button turns the heat back on.
+  - It counts real trigger presses, not temperature drops. The sensor sits about 6.75" above the cold inlet, so a single 3 s burst barely changes its reading.
+- **Valve open-time cap:** the firmware closes the solenoid after about 15 s of continuous open. If the microcontroller resets (watchdog), its outputs drop, so the valve closes rather than sticking open.
 - **Control box build:** off-the-shelf modules (ESP32 microcontroller board, small LED display, 3 buttons, relay-coil driver, 12 V → low-voltage regulator) on perfboard or a simple carrier behind a single-gang plate. Firmware is **ESPHome**.
   - It runs fully standalone.
   - It can also report to the boat network alongside the other ESP32 sensors.

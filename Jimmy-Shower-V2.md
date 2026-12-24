@@ -73,6 +73,9 @@
   - The ~9" element stands up from the bottom and fills the lower half of the 3" tank, leaving about 9" of water above it for the hot layer.
   - In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
   - The tank needs about 22–24" of vertical space, including the solenoid and the element wiring.
+  - **Sink variant: 3" × 12" spool** (about 1.27 L, unit about 16–18" tall). Everything else is the same hardware; only the spool length changes.
+    - It holds about 0.3 L of top-temperature water above the element, which is about 5 s at 1 GPM.
+    - Typical bursts are 3 s max and the tank recovers between them, so this is plenty.
   - **Cold inlet in the bottom cap** with a simple baffle, so incoming water spreads out instead of jetting up into the hot layer. There is no dip tube.
   - **Hot outlet at the top of the tank, threaded straight into the solenoid.** The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
   - The top outlet also purges any trapped air on the first bursts.

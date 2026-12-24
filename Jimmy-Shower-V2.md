@@ -60,6 +60,11 @@
   - Trigger: foot switch contacts.
 - **No separate hardware high-limit cutoff.** Over-temperature protection is the control box logic plus the T&P valve.
 - **Setpoint range:** 70 °F to 125 °F.
+- **Pressure:**
+  - Fresh-water pump cut-off is about **45 psi** (assumed).
+  - The T&P valve is set to **75 psi / 210 °F**. Candidate: Watts 1XL 75-210, a 1/2" thread-in valve, one of Watts' standard 75/100/125/150 psi settings.
+  - **Tank design point: 75 psi at 210 °F.** Every clamp, gasket and fitting must be rated above that.
+  - Why not 150 psi: heating to 125 °F doesn't raise pressure in normal use. The 2 L tank's expansion (about 1.2%, roughly 24 mL from 60 to 125 °F) goes into the house accumulator, a SEAFLO rated 125 psi max (see [[Plumbing]]). A 150 psi relief would sit above the accumulator's rating and force a needlessly heavy tank build.
 - **On/off:**
   - The whole system is switched at the **breaker**.
   - The control box's **heat on/off** button turns only the element on and off.

@@ -1,7 +1,7 @@
 *Design plans for V2 of the [[Jimmy-Shower]] water heater: a single-tank, in-tank-element unit used for both the shower and the sinks.*
 
 > [!NOTE]
-> Status: **requirements and core design decisions captured; parts research in progress** (2026-12-24). CAD files will live in the svdefiant.com repo under `cad/jimmy-shower-v2/`.
+> Status: **core design decisions captured; bill of materials in progress** (2026-12-24). CAD files will live in the svdefiant.com repo under `cad/jimmy-shower-v2/`.
 
 ## Goals
 
@@ -45,60 +45,70 @@
 
 - **The tank unit is dumb.** It holds the temp sensor, the element relay, the over-temperature cutoff, the 12 V supply and the solenoid. **All logic lives in the control box**, so there is only one microcontroller.
 - **Low-voltage power:** the tank unit has one 120V → 12V supply that powers the solenoid and the control box.
-- **Connectors:**
-  - Control: +12V, GND, relay drive, temp sense.
-  - Trigger: foot switch contacts.
+- **Connectors (Deutsch DT):**
+  - Control, 4-pin: +12V, GND, relay drive, temp sense.
+  - Trigger, 2-pin: foot switch contacts. The trigger switches the solenoid's 12 V directly, so water releases with the heat off.
 - **On/off:**
   - The whole system is switched at the **breaker**.
   - The control box's **heat on/off** button turns only the element on and off.
   - The foot trigger still releases water with the heat off.
 - **Setpoint range:** 70 °F to 125 °F.
+- **Temp sensor:** a 2-wire 10 kΩ NTC thermistor.
+  - It needs only the one sense pin plus GND.
+  - An open sensor reads at the ADC rail and a shorted one reads at ground, so faults are easy to detect.
 - **Firmware fault handling:** the heat turns off if the temp sensor reads open, shorted or out of range.
+- **Control box build:** off-the-shelf modules (ESP32 microcontroller board, small LED display, 3 buttons, relay-coil driver, 12 V → low-voltage regulator) on perfboard or a simple carrier behind a single-gang plate. Firmware is **ESPHome**.
+  - It runs fully standalone.
+  - It can also report to the boat network alongside the other ESP32 sensors.
 
 ### Power and element
 
 - 120V AC from the inverter (3 kW max burst).
-- **The element is a swappable part.** The tank uses a standard element port.
-- The port, relay, wiring, cutoff and connector are sized for **2.4 kW (20 A)**, which is V1's Eemax SPEX2412 rating.
-- **Starting element:** BrewHardware **ELEMENT1650_TC**. Specs:
+- **Element: BrewHardware ELEMENT1650_TC.** This is fixed; there is no upgrade path.
   - 1650 W at 120 V (13.75 A), ultra-low watt density. Lower watt density also means less scale.
   - About 9" long, welded to a **1.5" tri-clamp flange**, with integrated NEMA L6-30P blades.
   - **304 stainless.** That's acceptable for the element; the rest of the tank is 316.
   - About $65.
-  - Upgrade path: a 2100 W / 120 V version on the same 1.5" tri-clamp port (ELEMENT2100_TC).
-- Why: the energy per shower is the same at any wattage. Wattage only sets warm-up time and how fast the tank recovers after a burst.
-  - Recovery from a 2 s burst takes about 9 s at 2400 W and about 17 s at 1200 W.
-  - 2.4 kW needs a 25 A circuit (125% continuous rating for water heaters) and draws about 210 A from the 12 V bank through the inverter. 1200 W runs on a standard 15 A circuit.
-- If shower recovery is too slow, swap in a larger element. Nothing else changes.
+- The relay, wiring, cutoff and connectors are sized for the 13.75 A element.
+- Why this wattage:
+  - The energy per shower is the same at any wattage. Wattage only sets warm-up time and how fast the tank recovers after a burst.
+  - 1650 W runs on a standard 15 A circuit.
+  - The V1 Eemax was 2.4 kW: 20 A, needing a 25 A circuit and drawing about 210 A from the 12 V bank through the inverter.
 
 ### Tank and plumbing
 
-- **Tank:** about 2 L, **vertical, stratified**.
-  - **Body: 3" 316 tri-clamp spool, 18" long** (2.87" ID, about 1.9 L, in stock). The 3" tube was chosen over 4" because of the element shape.
-  - The ~9" element stands up from the bottom and fills the lower half of the 3" tank, leaving about 9" of water above it for the hot layer.
-  - In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
-  - The tank needs about 22–24" of vertical space, including the solenoid and the element wiring.
-  - **Sink variant: 3" × 12" spool** (about 1.27 L, unit about 16–18" tall). Everything else is the same hardware; only the spool length changes.
+- **Tank:** vertical, stratified.
+  - **Shower: 3" 316 tri-clamp spool, 18" long** (2.87" ID, about 1.9 L). The unit is about 22–24" tall including the solenoid and element wiring.
+  - **Sink: 3" × 12" spool** (about 1.27 L, unit about 16–18" tall). Everything else is the same hardware.
     - It holds about 0.3 L of top-temperature water above the element, which is about 5 s at 1 GPM.
     - Typical bursts are 3 s max and the tank recovers between them, so this is plenty.
-  - **Cold inlet in the bottom cap** with a simple baffle, so incoming water spreads out instead of jetting up into the hot layer. There is no dip tube.
-  - **Hot outlet at the top of the tank, threaded straight into the solenoid.** The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
-  - The top outlet also purges any trapped air on the first bursts.
-  - **Temp sensor:** a single sensor **just above the element tip**, in a side-port thermowell about 8.5" up from the bottom cap.
-  - **All tri-clamp hardware is 316**, including the 1.5" element clamp.
-    - It sees cold makeup water right away, so reheating starts as soon as a burst ends.
-    - After a burst the display reads a little below the outlet temperature, which is the safe direction to be wrong.
+  - Why 3" and not 4": the ~9" element stands up from the bottom cap and fills the lower half of a 3" tank, leaving water above it for the hot layer. In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
+- **Element:** concentric in the bottom cap, through a welded 1.5" tri-clamp ferrule.
+- **Cold inlet:** a 1/2" NPT side port welded to the spool about 1.75" above the bottom cap. A 1/2" port doesn't fit in the 3" bottom cap beside the 1.5" element port. There is no dip tube.
+- **Hot outlet:** a 1/2" NPT coupling welded at the centre of the top cap, threaded straight into the solenoid.
+  - The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
+  - The top outlet purges any trapped air on the first bursts.
+- **Temp sensor:** a single sensor **just above the element tip**, in a side-port thermowell about 8.5" up from the bottom cap.
+  - It sees cold makeup water right away, so reheating starts as soon as a burst ends.
+  - After a burst the display reads a little below the outlet temperature, which is the safe direction to be wrong.
+- **All tri-clamp hardware is 316**, including the 1.5" element clamp.
+- **Welding per unit:**
+  - bore the bottom cap and weld in the 1.5" ferrule
+  - weld a 1/2" coupling into the top cap
+  - weld two 1/2" couplings onto the spool
 - **No check valve on the supply.** The open supply line is the tank's expansion path, back to the house accumulator. Expansion is about 1.2% from 60 to 125 °F, roughly 24 mL for 2 L. The accumulator is a SEAFLO rated 125 psi max (see [[Plumbing]]).
   - Because the supply enters from below, heat can't rise out into the supply line, so no heat trap is needed.
 - **Outlets:** fixed spigots and a fixed rain shower head, with no hoses.
+- **Solenoid:** U.S. Solid 316 stainless, 12 VDC, normally closed, with FKM seals. No NSF certification is required; the stainless body avoids leaded brass.
 
 ### Safety: over-temperature cutoff (no relief valve)
 
-- **A manual-reset 150 °F snap-disc cutoff replaces the T&P valve.** There is no relief valve. The house supply backfeed takes care of expansion pressure, so the hazard to prevent is overheating, and the cutoff stops that well before steam or high pressure can form.
+- **A manual-reset 160 °F snap-disc cutoff replaces the T&P valve.** There is no relief valve. The house supply backfeed takes care of expansion pressure, so the hazard to prevent is overheating, and the cutoff stops that well before steam or high pressure can form.
+- **Part:** Senasys 432 series, a 1/2" disc, stocked at 160 °F, **rated 15 A**. That covers the 13.75 A element.
+- **160 °F, not 150 °F:** these discs are only accurate to about ±11 °F. A 150 °F part could trip as low as about 139 °F, too close to the 125 °F setpoint and the hotter top layer. A 160 °F part trips between about 149 and 171 °F.
 - **Wired in series with the element's 120 V feed**, independent of the relay. It opens even if the relay welds shut (the most likely runaway failure) or the control box fails with the heat commanded on.
-- **Rated for the full 2.4 kW / 20 A element current.** Candidate: the Senasys 404 series, 3/4" manual reset, rated up to 25 A at 120 VAC. A 150 °F calibration still needs to be confirmed.
-- **Manual reset**, so a tripped unit stays off until someone looks at it. An auto-reset cutoff with a welded relay would hold the tank at about 150 °F, which scalds, with no sign of the failure.
-- **150 °F, mounted near the top of the tank.** A 150 °F trip leaves margin over the 125 °F max setpoint for the hotter stratified top layer, so it doesn't trip in normal use.
+- **Manual reset**, so a tripped unit stays off until someone looks at it. An auto-reset cutoff with a welded relay would hold the tank at the trip temperature, which scalds, with no sign of the failure.
+- **Mounted on the outer face of the top cap.**
 
 ### Component ratings
 

@@ -128,7 +128,7 @@
 
 ### Packaging, mounting and power feed
 
-- **Electronics enclosure clamped to the tank.** It holds the relay, the 12 V supply, the element cord connector, both Deutsch connectors and (on the shower unit) the air switch.
+- **Electronics enclosure clamped to the tank.** It holds the relay, the 12 V supply, the element cord connector, the power cord entry and the 6-pin Deutsch connector. It is identical on the shower and sink units.
   - It stands off from the tube so the electronics don't sit against the 125 °F wall.
   - It is out of the drip path below the bottom cap.
 - **Mounting:** two clamps around the 3" tube, screwed to a bulkhead or cabinet wall.

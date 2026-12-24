@@ -103,8 +103,10 @@
   - The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
   - The top outlet purges any trapped air on the first bursts.
 - **Temp sensor:** a single sensor **just above the element tip**, in a side-port thermowell about 8.5" up from the bottom cap.
-  - It sees cold makeup water right away, so reheating starts as soon as a burst ends.
-  - After a burst the display reads a little below the outlet temperature, which is the safe direction to be wrong.
+  - Cold makeup water stays at the bottom and pushes the column up, so the sensor usually sees it about one burst later. Reheating starts around the second burst.
+  - Shower: about 1 L of hot water sits above the sensor, so the outlet stays hot.
+  - Sink: about 0.3 L of hot water is still left when reheating starts. That's tight, but enough for 3 s bursts.
+  - This assumes the water moves up as one column. Real mixing makes the sensor react somewhat sooner.
 - **All tri-clamp hardware is 316**, including the 1.5" element clamp.
 - **Welding per unit:**
   - bore the bottom cap and weld in the 1.5" ferrule

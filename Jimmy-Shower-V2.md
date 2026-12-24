@@ -45,8 +45,21 @@
 
 - **The tank unit is dumb.** It has a temperature sensor, the element relay and power, and nothing else. **All logic lives in the control box**, so there is only one microcontroller.
 - **Relief valve:** a dumb, thread-in **temperature-and-pressure (T&P)** valve.
-- **Power:** 120V AC from the inverter (3 kW max burst). Element draw should be **1200 W or less** so it can run anywhere, and lower is better even if warm-up takes longer. That is half the V1 Eemax SPEX2412, which is rated 2.4 kW / 20 A at 120 V.
-- **Tank volume:** 1–2 L.
+- **Power:** 120V AC from the inverter (3 kW max burst).
+  - **Element is a swappable part.** The tank uses a standard element port.
+  - The port, relay, wiring and connector are sized for **2.4 kW (20 A)**, which is V1's Eemax SPEX2412 rating.
+  - **Starting element:** about 1200–1500 W, ultra-low watt density.
+  - Why: the energy per shower is the same at any wattage. Wattage only sets warm-up time and how fast the tank recovers after a burst.
+    - Recovery from a 2 s burst takes about 9 s at 2400 W and about 17 s at 1200 W.
+    - 2.4 kW needs a 25 A circuit (125% continuous rating for water heaters) and draws about 210 A from the 12 V bank through the inverter. 1200 W runs on a standard 15 A circuit.
+  - If shower recovery is too slow, swap in a larger element. Nothing else changes.
+- **Tank:** 2 L, **stratified**. Cold makeup water enters at the bottom through a dip tube, and hot water is drawn from the top, so bursts pull from the hottest water.
+- **Low-voltage power:** the tank unit has one 120V → 12V supply that powers the solenoid and the control box.
+- **Connectors:**
+  - Control: +12V, GND, relay drive, temp sense.
+  - Trigger: foot switch contacts.
+- **No separate hardware high-limit cutoff.** Over-temperature protection is the control box logic plus the T&P valve.
+- **Setpoint range:** 70 °F to 125 °F.
 - **On/off:**
   - The whole system is switched at the **breaker**.
   - The control box's **heat on/off** button turns only the element on and off.

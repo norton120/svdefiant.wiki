@@ -57,6 +57,7 @@
   - It needs only the one sense pin plus GND.
   - An open sensor reads at the ADC rail and a shorted one reads at ground, so faults are easy to detect.
 - **Firmware fault handling:** the heat turns off if the temp sensor reads open, shorted or out of range.
+- **Idle shutoff:** once the tank has reached the setpoint, the heat turns off if the trigger hasn't been used for **10 minutes**. The heat button turns it back on.
 - **Control box build:** off-the-shelf modules (ESP32 microcontroller board, small LED display, 3 buttons, relay-coil driver, 12 V → low-voltage regulator) on perfboard or a simple carrier behind a single-gang plate. Firmware is **ESPHome**.
   - It runs fully standalone.
   - It can also report to the boat network alongside the other ESP32 sensors.

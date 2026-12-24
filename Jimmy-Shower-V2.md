@@ -46,9 +46,19 @@
 
 - **The tank unit is dumb.** It holds the temp sensor, the element relay, the over-temperature cutoff, the 12 V supply and the solenoid. **All logic lives in the control box**, so there is only one microcontroller.
 - **Low-voltage power:** the tank unit has one 120V → 12V supply that powers the solenoid and the control box.
-- **Connectors (Deutsch DT):**
-  - Control, 4-pin: +12V, GND, relay drive, temp sense.
-  - Trigger, 2-pin: foot switch contacts. The trigger switches the solenoid's 12 V directly, so water releases with the heat off.
+- **Connector:** one **Deutsch DT 6-pin** connector between the tank and the control box. DT has no 5-pin size, so pin 6 is spare.
+
+  | Pin | Function |
+  |---|---|
+  | 1 | +12 V |
+  | 2 | GND |
+  | 3 | Element relay drive |
+  | 4 | Temp sense |
+  | 5 | Solenoid drive |
+  | 6 | Spare |
+
+  - **The control box opens the solenoid** with a low-side MOSFET driver (a second Adafruit 5648), using the trigger input.
+  - The control cable is **18 AWG** because it carries the solenoid's 1.67 A. At 22 AWG over about 3 m, the drop would be about 0.5 V.
 - **On/off:**
   - The whole system is switched at the **breaker**.
   - The control box's **heat on/off** button turns only the element on and off.

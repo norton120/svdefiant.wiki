@@ -93,8 +93,12 @@
 ### Tank and plumbing
 
 - **Tank:** vertical, stratified.
-  - **Shower: 3" 316 tri-clamp spool, 18" long** (2.87" ID, about 1.9 L). The unit is about 22–24" tall including the solenoid and element wiring.
-  - **Sink: 3" × 12" spool, mounted HORIZONTALLY** (about 1.27 L). Under-sink height is the constraint, so the tank lies along the wall and the element's end stack (ferrule, element base, twist-lock plug, about 6.4") adds length instead of height. Target overall height is about 4–5", and length about 20".
+  - **Built from bought parts (rev D).** Each joint is a 3" clamp and gasket:
+    - **Port spool:** a 70 mm 3" spool section with a 1/2" FNPT port welded on at the factory (Oakstills, 304). Its port points at the tube centre and can be turned to any angle before clamping.
+    - **Plain spool:** a 3" spool section with no ports.
+    - **Cap reducer:** a 3" cap with a built-in 1.5" tri-clamp port for the element. It is concentric on the shower, and eccentric (port off-centre) on the sink.
+  - **Shower, bottom to top:** cap reducer + element | port spool (cold inlet) | 4" | port spool (sensor) | 6" | port spool (hot outlet) | plain cap with the cutoff. The tank is 18.5" long (2.87" ID, about 1.96 L), with 6 clamp joints. The unit is about **27.6" tall** including the element plug.
+  - **Sink: about 11.6" of tank, mounted HORIZONTALLY** (about 1.23 L). Under-sink height is the constraint, so the tank lies along the wall and the element's end stack (ferrule, element base, twist-lock plug, about 6.4") adds length instead of height. Target overall height is about 4–5", and length about 20".
     - **The tank is mixed, not stratified.** A flat 3" tube has only 2.87" of height to layer in, and the element mixes it. Each burst pulls the outlet temperature down gradually. A 3 s burst drops it about 10 °F at 1 GPM and about 20 °F at 2 GPM (60 °F supply, 125 °F setpoint), then the tank recovers. That is similar to V1's ~10 °F per burst.
     - **Element offset low:** the welder places the 1.5" ferrule off-centre toward the bottom of the cap, up to about 0.68". That way the element heats the cold makeup water lying along the bottom.
     - **As drawn (rev C): 19.98" L × 4.41" H × 8.53" D.** The element end is on the right as seen from the room. A left-hand install needs a mirrored spool.

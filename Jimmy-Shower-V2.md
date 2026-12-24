@@ -68,7 +68,11 @@
 
 ### Tank and plumbing
 
-- **Tank:** 2 L, **vertical, stratified**.
+- **Tank:** about 2 L, **vertical, stratified**.
+  - **Body: 3" 316 tri-clamp spool, 18" long** (2.87" ID, about 1.9 L, in stock). The 3" tube was chosen over 4" because of the element shape.
+  - The ~9" element stands up from the bottom and fills the lower half of the 3" tank, leaving about 9" of water above it for the hot layer.
+  - In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
+  - The tank needs about 22–24" of vertical space, including the solenoid and the element wiring.
   - **Cold inlet in the bottom cap** with a simple baffle, so incoming water spreads out instead of jetting up into the hot layer. There is no dip tube.
   - **Hot outlet at the top of the tank, threaded straight into the solenoid.** The solenoid has an extremely short run to the faucet or shower head in every installation, so no hot line leaves the tank.
   - The top outlet also purges any trapped air on the first bursts.

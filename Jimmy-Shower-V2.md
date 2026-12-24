@@ -90,7 +90,7 @@
 ### Component ratings
 
 - **Parts are rated for normal operation:** water up to 125 °F, house pressure (pump cut-off about 45 psi, assumed), with ordinary margin.
-- **Tank shell (clamps, gaskets, caps):** rated at or above the accumulator's 125 psi at normal operating temperature.
+- **Tank shell (clamps, gaskets, caps):** rated for house pressure, 45 psi max, at normal operating temperature, with ordinary margin. This is the same standard as every other fitting in the fresh-water system.
 - Parts are not sized to survive the failure of other parts. A tripped cutoff means a failed component that gets replaced.
 
 ### Scope

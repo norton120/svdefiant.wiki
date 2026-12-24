@@ -12,7 +12,7 @@
 - **Serviceable.** Build the tank from **316 stainless tri-clamp** components so it can be taken apart for cleaning and descaling. This replaces V1's sealed aluminum coolant tank.
 - **Smaller footprint.** Without the pump, the transformers and the check valves, the unit should be much more compact than V1.
 - **Overheat safety.** V1 has no hardware protection. V2 has a hardware over-temperature cutoff (see Design decisions).
-- **Controls decoupled from the tank.** The tank unit has two automotive or Deutsch connectors, one for the control box and one for the trigger (pinouts under Design decisions).
+- **Controls decoupled from the tank.** The tank unit has a single Deutsch connector to the control box (pinout under Design decisions). Triggers wire to the control box, not the tank.
   - Different control boxes and triggers can then use the same core hardware, installed in different ways.
 
 ### Control box #1: sinks

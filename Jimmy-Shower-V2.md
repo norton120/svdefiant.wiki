@@ -82,7 +82,7 @@
 - **Element: BrewHardware ELEMENT1650_TC.** This is fixed; there is no upgrade path.
   - 1650 W at 120 V (13.75 A), ultra-low watt density. Lower watt density also means less scale.
   - About 9" long, welded to a **1.5" tri-clamp flange**, with integrated NEMA L6-30P blades.
-  - **304 stainless.** That's acceptable for the element; the rest of the tank is 316.
+  - **304 stainless**, like several of the tank parts.
   - About $65.
 - The relay, wiring, cutoff and connectors are sized for the 13.75 A element.
 - Why this wattage:

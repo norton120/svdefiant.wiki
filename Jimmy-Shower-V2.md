@@ -106,7 +106,7 @@
       - the same eccentric cap, port UP: this is the **hot outlet**.
     - **Outlet train:** 1.5" TC × 1/2" FNPT adapter → street elbow down → street elbow toward the room → close nipple → solenoid, with its coil up.
     - **Why the outlet is in the far cap:** a radial coupling points at the tube centre. Facing the room it would sit at mid-height, with about a third of the tank above it filling with air. Facing up, it would add about 2" of height. The high eccentric port traps only about 25 mL of air.
-    - **As drawn (rev D): 24.0" L × 4.56" H** (27.1" L including the element cord loop), with 4 clamp joints. The outlet train adds about 4" of length over rev C. The element end is on the right as seen from the room.
+    - **As drawn (rev E): 24.4" L × 4.56" H** (27.5" L including the element cord loop), with 2 clamp joints on the tank. The outlet train adds about 4" of length over rev C. The element end is on the right as seen from the room.
     - **Cutoff:** on the element-end cap, 0.75" above centre (above the low element port), below the air layer so it stays wetted.
     - **Electronics box:** the same Hammond 1554J2GY, hung lid-down in front of the element end.
   - **The shower unit stays vertical.** There is plenty of height there.

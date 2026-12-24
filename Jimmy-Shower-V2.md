@@ -113,8 +113,8 @@
     - **Electronics box:** the same Hammond 1554J2GY, hung lid-down in front of the element end.
   - **The shower unit stays vertical.** There is plenty of height there.
   - Why 3" and not 4": the ~9" element stands up from the bottom cap and fills the lower half of a 3" tank, leaving water above it for the hot layer. In a 4" tank, 2 L is only about 10.6" tall, so the element would run nearly the full height and stir the whole tank.
-- **Element:** concentric in the bottom cap, through a welded 1.5" tri-clamp ferrule.
-- **Cold inlet:** a 1/2" NPT side port welded to the spool about 1.75" above the bottom cap. A 1/2" port doesn't fit in the 3" bottom cap beside the 1.5" element port. There is no dip tube.
+- **Element:** clamped to the 1.5" port of the stock cap reducer (concentric on the shower).
+- **Cold inlet:** the first port spool, its port about 1.7" above the bottom cap. A 1/2" port doesn't fit in the 3" bottom cap beside the 1.5" element port. There is no dip tube.
 - **Height rule: nothing sticks out of the top except what has to.** Every component except the element mounts on the side of the tube, because these units go into spaces with limited height.
 - **Hot outlet:** a 1/2" NPT half-coupling welded to the **side of the spool just below the top ferrule**. The solenoid threads on horizontally, beside the tank.
   - Its coil points sideways, not up, if U.S. Solid's mounting rules allow. This still needs to be verified.

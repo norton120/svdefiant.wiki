@@ -102,9 +102,7 @@
     - **The tank is mixed, not stratified.** A flat 3" tube has only 2.87" of height to layer in, and the element mixes it. Each burst pulls the outlet temperature down gradually. A 3 s burst drops it about 10 °F at 1 GPM and about 20 °F at 2 GPM (60 °F supply, 125 °F setpoint), then the tank recovers. That is similar to V1's ~10 °F per burst.
     - **Stack, element end first:**
       - eccentric cap reducer, port DOWN, holding the element (offset about 0.6" low, so the element heats the cold makeup water along the bottom);
-      - port spool: cold inlet, 30° below horizontal, toward the room;
-      - port spool: sensor, horizontal, toward the room;
-      - plain 6";
+      - 12" spool: cold inlet coupling 1.69" in, 30° below horizontal, toward the room; sensor coupling 5.50" in, horizontal, toward the room;
       - the same eccentric cap, port UP: this is the **hot outlet**.
     - **Outlet train:** 1.5" TC × 1/2" FNPT adapter → street elbow down → street elbow toward the room → close nipple → solenoid, with its coil up.
     - **Why the outlet is in the far cap:** a bought port points at the tube centre. Facing the room it would sit at mid-height, with about a third of the tank above it filling with air. Facing up, it would add about 2" of height. The high eccentric port traps only about 25 mL of air.

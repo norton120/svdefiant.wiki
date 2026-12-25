@@ -1,7 +1,7 @@
 *Design plans for V2 of the [[Jimmy-Shower]] water heater: a single-tank, in-tank-element unit used for both the shower and the sinks.*
 
 > [!NOTE]
-> Status: **rev E, stock parts + simple welds** (2026-12-24), merged to `main` (PR #143, 2026-12-25). Each tank is one stock spool between bought caps, with ordinary ½" couplings welded on (3 on the shower, 2 on the sink). Rev D's no-weld port spools were dropped because delivery was about Feb 21–23. The weld sheets are W1–W4 in `cad/jimmy-shower-v2/weld/`. `cad/jimmy-shower-v2/` in the svdefiant repo holds the models, schematics and BOM; start with its `HANDOFF.md`.
+> Status: **rev E, stock parts + simple welds** (2026-12-24), merged to `main` (PR #143, 2026-12-25). Each tank is one stock spool between bought caps, with ordinary ½" couplings welded on (3 on the shower, 2 on the sink). Rev D's no-weld port spools were dropped because delivery was about Feb 21–23. The weld sheets are W1–W4 in `cad/jimmy-shower-v2/weld/`. `cad/jimmy-shower-v2/` in the svdefiant repo holds the models, schematics and BOM; its `README.md` lists the files.
 
 ## Goals
 

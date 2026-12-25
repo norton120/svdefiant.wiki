@@ -159,7 +159,7 @@
 
 ### Bill of materials
 
-Draft, 2026-12-24: [`cad/jimmy-shower-v2/bom.md`](https://github.com/norton120/svdefiant/blob/jimmy-shower-v2-cad/cad/jimmy-shower-v2/bom.md). Rev E: about **$532 per shower unit** (including the shower trigger) and **$549 per sink unit**, including the control box, plus a welding quote. The spools are in stock (7 and 3). Wire, fasteners, the sink outlet adapter, the sink foot switch and the welding are not priced yet.
+Draft, 2026-12-24: [`cad/jimmy-shower-v2/bom.md`](https://github.com/norton120/svdefiant/blob/main/cad/jimmy-shower-v2/bom.md). Rev E: about **$532 per shower unit** (including the shower trigger) and **$549 per sink unit**, including the control box, plus a welding quote. The spools are in stock (7 and 3). Wire, fasteners, the sink outlet adapter, the sink foot switch and the welding are not priced yet.
 
 ### Component ratings
 

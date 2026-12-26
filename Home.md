@@ -17,7 +17,7 @@ This also serves as a technical log of sorts, and saves normal people the pain o
 | LOA | 41' 3" |
 | LWL | 30' 6" |
 | Beam | 12' |
-| Draft | 6' (_very_ full keel) |
+| Draft | ~5'6" actual; 6' used as the rough planning number (_very_ full keel) |
 | Rudder | cutaway forefoot keel-hung |
 | Displacement | 18,500 lb |
 | Ballast | 6,500 lb |

@@ -119,7 +119,7 @@ AvNav draws **offline NOAA ENC vector charts** itself, using the **ochartsng** p
   - The loader logs to `/home/pi/enc-load.log`.
   - The original zips are kept in `~/Documents/Charts/ENC/noaa-cgd-2026-12-26/`.
 - **Updating:** re-run the loader before a big leg (agent skill `update-charts`). The importer sees the changed zip and reconverts it.
-- **Overlays:** the waypoints and all five Bob423 tracks are in the default overlay config, `/home/pi/avnav/data/charts/int@default.cfg`, so they appear on every chart.
+- **Overlays:** the waypoints and all five Bob423 tracks are in the default overlay config, `/home/pi/avnav/data/charts/int@default.cfg`, so they appear on every chart. Gotcha: each overlay entry needs `"server": true`, or the AvNav client greys it out. The waypoints entry also needs `"icons": "/overlays/waypoints-icons.zip"`, or it doesn't draw. Fixed 2026-12-26.
 
 ### Online chart sources: disabled on purpose
 

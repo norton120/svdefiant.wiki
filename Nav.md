@@ -105,8 +105,34 @@ Total ~10–11A continuous. **Previous owner had 30A fuses on 12/2 — fire haza
 
 ## Charts
 
-- NOAA ENC vector charts via OpenCPN Chart Downloader plugin
-- Priority regions: US4MD (Chesapeake MD), US4VA (Chesapeake VA), then US4DE / US4NJ / US4NY for northbound
+### AvNav: offline NOAA ENC charts (since 2026-12-26)
+
+AvNav draws **offline NOAA ENC vector charts** itself, using the **ochartsng** plugin. It needs no internet, and it's faster and clearer than the old online source.
+
+- **Chart sets:** `NOAA_ENC_07CGD`, `NOAA_ENC_05CGD` and `NOAA_ENC_01CGD`, one per Coast Guard district:
+  - **District 7:** SC to the Keys, Florida's Gulf coast to about 84°W, and Puerto Rico
+  - **District 5:** NJ to NC
+  - **District 1:** NY and New England to the Canadian border
+- **Source:** `https://charts.noaa.gov/ENCs/<NN>CGD_ENCs.zip`. NOAA rebuilds these daily.
+- **Loading:** `/home/pi/enc-load.sh` downloads the districts south first and drops each zip into AvNav's import folder, `/home/pi/avnav/data/import/`. The importer converts them with the ochartsng S57 converter at nice 19, about 8 minutes per district on the Pi 5.
+  - Converted charts are written to `/home/pi/avnav/data/ochartsng/charts/`.
+  - The loader logs to `/home/pi/enc-load.log`.
+  - The original zips are kept in `~/Documents/Charts/ENC/noaa-cgd-2026-12-26/`.
+- **Updating:** re-run the loader before a big leg (agent skill `update-charts`). The importer sees the changed zip and reconverts it.
+- **Overlays:** the waypoints and all five Bob423 tracks are in the default overlay config, `/home/pi/avnav/data/charts/int@default.cfg`, so they appear on every chart.
+
+### Online chart sources: disabled on purpose
+
+- The **MapProxy plugin** is disabled (`<system-mapproxy enabled="False"/>` in `avnav_server.xml`). It used to stream NOAA ENC tiles from `gis.charttools.noaa.gov` and saved tiles only for areas seeded in advance.
+  - On 2026-12-26 a 4-minute internet drop just west of Charleston, outside the seeded Santee–Charleston area, blanked the charts on every client.
+  - The policy now: offline charts only. If they break, the screen goes blank while there's still internet to fix it.
+- The **OpenStreetMap online chart** is disabled. Its file was renamed to `charts/osm-online.xml.disabled-20261226-114057`.
+- **Backups:** `avnav_server.xml.bak-20261226-114057-offline-charts` and `charts/int@default.cfg.bak-20261226-114057`. The old MapProxy tile cache (about 741 MB) is still in `/home/pi/avnav/data/mapproxy/cache_data/`.
+- **To undo:** turn the `system-mapproxy` plugin back on from AvNav's server/status page, or with the live config API (`request=api&type=config&command=setConfig&handlerId=<PluginHandler id>&child=system-mapproxy&_json={"enabled":true}`).
+
+### Older notes
+
+- NOAA ENC vector charts via the OpenCPN Chart Downloader plugin. Priority regions: US4MD (Chesapeake MD), US4VA (Chesapeake VA), then US4DE / US4NJ / US4NY northbound. Older NOAA Region 03/04/06 ENC downloads (Apr 2026) are in `~/Documents/Charts/ENC/`.
 
 ## Networking / nav-desk Pis
 
